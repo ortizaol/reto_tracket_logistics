@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:27:42.001749+00:00",
+  "generated_at": "2026-12-23T22:44:11.608380+00:00",
   "sources": {
     "google_news": 120,
     "bluesky": 0,
@@ -13,22 +13,22 @@
   ],
   "events": [
     {
-      "tipo_evento": "clima",
-      "ubicacion": "México",
-      "severidad": 3,
-      "resumen": "Cierre de puertos en México por frente frío 14 y tormenta invernal: regiones afectadas y recomendaciones - Debate",
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Huelga de transporte 23 y 24 de diciembre: desconvocada - Pixidia",
       "actores": [],
       "fuentes": [
         {
-          "fuente": "Debate",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYlJHdVpNQ0dqbG8yTzZXODFzYnRydjhYR2NPSHBWUzhyeFhMTG5CN0YxeXg4OEQ2blFQWmwxNXdrQ3AyMkhJblJSS2dJZWJvQXFlalFrVFpma3NHbEVBOUhRWkNvMzhROUpETmF1MjNOMmlHTl9SdWFqRDJoWFplaFB5ZDVRWmhOb2RrT1U5TnVoMXFjWTBzSzM4SG45QXVqamRnNjRwcVZiUERlNlF5YjBYTE1CTEhQcF9nd09DUzdiSXhuRkxOOENYY1ZKNFluVjZ3NXhPbzBNV3BlUWplTkVoV2RIWW01X3RuWg?oc=5",
-          "fecha": "Tue, 22 Dec 2026 21:44:56 GMT",
+          "fuente": "Pixidia",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XSWFtd19ic1dKclI3c1ZiY09sMUZWRlpZR1pwR2pQMXZpbVltZ0NxbHAxSkdOdWZSMDBGNzNiMFA1Ul9tSDdtckNzb2VwQ1VRanBXbUxfb0x1TkZtbnVHV2ZFZjZieWNmOV9rcUFXS0VoYnQtRUJhRWh3?oc=5",
+          "fecha": "Wed, 23 Dec 2026 13:41:38 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-22T21:44:56+00:00",
-      "score": 1.6573,
+      "fecha_mas_reciente": "2026-12-23T13:41:38+00:00",
+      "score": 1.2166,
       "id": 1
     },
     {
@@ -47,8 +47,27 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-23T12:50:00+00:00",
-      "score": 1.3738,
+      "score": 1.2016,
       "id": 2
+    },
+    {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Congestión portuaria y nuevo piloto TIR de China - CMB News",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "CMB News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZGkwOGVKRmFOZjgzRUl5SHFTWDhfazVrU0hWTXVtWldwV3IwSEJaSEdkdlVhTVZnZkVtQ1h5dS1Dd2lmakk1WDc0SE5VX0xLUkd5YzdzZko0R1Jiek53YXpqeEdYSVNETDZqQTk0UTM1cHNKWDYwYU1RWkN6Q2prWEdoV2E5MnFFSTdGekhIU1pTZVFjbkxwcURmaGpQbkpMbFdDTTlyS0E2MG8yakE0ZkJhcTlmWGNWSFVrTXByMA?oc=5",
+          "fecha": "Wed, 23 Dec 2026 07:07:59 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-23T07:07:59+00:00",
+      "score": 1.1066,
+      "id": 3
     },
     {
       "tipo_evento": "paro",
@@ -97,22 +116,16 @@
           "origen": "google_news"
         },
         {
-          "fuente": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGZrZWRGcUxaOHF3VVIxSVRGR3FRX3E3NnRqM2d0VkN3U29jZ2FxejNlMlk0UkUwRldQVmc1M2lrTjIwMGRQZ0lwWGR0WkZsMGs1WlR0bkhfcmdvYlBtVG0zdDVFR05NVmx5cGtjYlZmX1ZrcldjTDFrYTJubDlBQ21fSVQ4eGVMNzdubGVNcThlU2gxVzhHX2xhVHJkSGRUdmNpSVEwY3hkWktsYkFTbVJtMjVJNTFBZ1VWcmlJQ3pxa0xUQXFvU1JCc2NBcG5JUHkxNUVINzllOUnSAfYBQVVfeXFMTXZQRFZvVkRMRXEydkdUV1NlTE84RzNZbFdlLTVJa3FxMmFvODFSMXc1NUpkeTdlTzhEdWZBQlpxZDQwUk1EeHg2Ynh0RGVoWFpBTUlxTlg0ZFhlcXhwcGpTX0J4Z2hvcG4tMjVIb1pMV2pmZDZmcURqenpqcjFlWjJOSDB5TlF6M21halB6U000ZmVCRHFrZ0N1UFlYN2l6MEM4cFFYR2J5al9OMG5PX2dhSlVwNjFvRF80Z3E3dldiWmNoZlhITzFfQnFTbkJZelNfdFlZREJmZGpTdG1PeEJtNmMzREh5bFEwbmUyak5JUHJZNUlB?oc=5",
-          "fecha": "Sun, 29 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        },
-        {
           "fuente": "El Confidencial",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbGcwUWxvNm1wbzlZdERRSDhXSHlVenVCQk92T2xDa3pfNUdTVExNNC1MaENaUDktZkhESEFDYmlNSTRsOFhyd1Q5b2VKcDF0Ul83MHFLTV9jQ2NwQzhsa1RYdDE3M2ROUF9KQjhCX2hTVzkwTW1NZ2tzLUc3bUJvNGFiUVF3MTU2SWp3V0xFWUtOblNrYnoxdGZBNzhVWEVQLWRCNVdRRl9ieUk4ZFUxeDR3?oc=5",
           "fecha": "Wed, 16 Dec 2026 13:02:00 GMT",
           "origen": "google_news"
         }
       ],
-      "n_fuentes": 8,
+      "n_fuentes": 7,
       "fecha_mas_reciente": "2026-12-16T18:11:14+00:00",
-      "score": 1.0396,
-      "id": 3
+      "score": 0.8606,
+      "id": 4
     },
     {
       "tipo_evento": "congestion",
@@ -130,46 +143,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-22T08:00:00+00:00",
-      "score": 0.9059,
-      "id": 4
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "CIARA-CEC Rejects Strike in the Edible Oil Industry - Data Portuaria",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Data Portuaria",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0E5MGR6Z3NrM0JmLUxsSjk3VW5STHdJWXpPMzNXNVl1ZVYwLW9EcGlQRXdiemhHTEJUY0xqYUN2WXNwLVVndkhnc2xxLXR5WTdBVnRNeGs4eFJxZEFjcEljUkNPV3FBcUR0Y3d5bkdmblNJQW9ZQWNiWmpiM3pYNnNsMkNxUHZjWGZpNW5fd3huaGRpYVg1bnZlRVFBMFhLR3pYcmFCaEdrR2lkSmVCYWxLZnN4a2Qx?oc=5",
-          "fecha": "Mon, 21 Dec 2026 19:03:10 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-21T19:03:10+00:00",
-      "score": 0.7514,
+      "score": 0.7924,
       "id": 5
-    },
-    {
-      "tipo_evento": "bloqueo",
-      "ubicacion": "Colombia",
-      "severidad": 2,
-      "resumen": "Bloqueo y quema de vehículos en la vía Panamericana de Colombia: De La Espriella despliega la Fuerza Pública - moncloa.com",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "moncloa.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYXdnY1Z2S0Z4aDBtTmFZTng4NUptTjlfNnN6XzN1dzFQaDFDZWV0ekRhdjNUMVlpVi1HbDNnaEF3cC1EYzlqbEJPV3JsVnNlU3M1MzM3cGZZcGM0NldhZWJSX052UFBDSWxkWDJZMDFiT2FMQjRxTDNwbFFka3IzaWRmSQ?oc=5",
-          "fecha": "Sat, 19 Dec 2026 18:43:34 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-19T18:43:34+00:00",
-      "score": 0.3739,
-      "id": 6
     },
     {
       "tipo_evento": "bloqueo",
@@ -187,8 +162,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-19T15:06:16+00:00",
-      "score": 0.3549,
-      "id": 7
+      "score": 0.3104,
+      "id": 6
     },
     {
       "tipo_evento": "paro",
@@ -208,8 +183,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-19T15:00:05+00:00",
-      "score": 0.3544,
-      "id": 8
+      "score": 0.3099,
+      "id": 7
     },
     {
       "tipo_evento": "bloqueo",
@@ -227,26 +202,47 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-19T04:10:31+00:00",
-      "score": 0.3031,
+      "score": 0.2651,
+      "id": 8
+    },
+    {
+      "tipo_evento": "bloqueo",
+      "ubicacion": "Santa Marta",
+      "severidad": 5,
+      "resumen": "Bloqueo en Tasajera paraliza la vía Santa Marta-Barranquilla: comunidad protesta por falta de agua potable - El Tiempo",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "El Tiempo",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcEdhQ1VRMjdzYmk0ODRoNndMSDQwVTBFemgtYzdHRnpFdEVaNUJFWTgwR2ZybndZOUpzdUdYNUxKNUh5c280dXlha0JKdW96MEpyb1EwZG9NUm1nR3B6eGpSbGd3NmlvTDJVc1QxVjRsbjB1TzY0S2VXM2YzNm1xeXRKQmdrZnRKMlBXaXgtdFVUTXpBa3czcURoNi10UEViMThaNXg5T0NmNTJNUkR6Rk1KX1JnT1E2QmdGcGVYb1RJV1NGSkRsOWU0RzF1ODJiYjFRbXd5NkNoT3JYNWRNUEZHQ3pfbEFvektYdkFMX01JcmMx0gH6AUFVX3lxTE5Ca283V0FIU3BuQnJuRjlBNVBnbWxUa21RQWNQcEkyZV9kRC0tWVozRjZpOENwZVFoMHdDMFZDUDZ2TWM4dWgxN0hfd1pLYXpjaVd5MGtQMk1JOTgyUUROd2hWcDdlUEVoYTlYWjd6NDcwcVZrX0RfNDNFem1Wb1JhcmNzWUdHZmVseElxc09LYTBYUUNILXRGUDg1MUZOTDFVVkhhcjd0ZEFqajdmWlhmWGVNclRKRktXREFjUExFbWJxbVNHX3h1enBTVnVINndMNmFIU1I5RTROSU1wcW1fYTdpS2hNTlU5UXRYeUUtVW55WVE1QjV0MEE?oc=5",
+          "fecha": "Sun, 11 Oct 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-10-11T07:00:00+00:00",
+      "score": 0.1733,
       "id": 9
     },
     {
       "tipo_evento": "paro",
       "ubicacion": "",
-      "severidad": 2,
-      "resumen": "La huelga del transporte se traslada al 15 de enero - Camión Actualidad",
-      "actores": [],
+      "severidad": 5,
+      "resumen": "CCOO confirma la huelga de transportistas del 23 y 24, con el objetivo de avanzar hacia una huelga indefinida - Europa Press",
+      "actores": [
+        "transportistas"
+      ],
       "fuentes": [
         {
-          "fuente": "Camión Actualidad",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV29jdTRrSDFTMU5nWXNzTTZVdWFha01XSmE0MVZLY3VyQXFvQVRZYWFqdnRmdnIxZEtFVUUwaVlrOVA1WkZMYUUtbEdyVjdVOUFfNUdFLXZPdVRuYzhxTWZUZlBPM1Yxc2ozbjV6MjdLMTFyM1BEb2Y2RkdETGkwbDhUV1locjdtOWZFc0RwYmFYSWhpaTM2YXROOE42a3BleHVtbWxvQ3U?oc=5",
-          "fecha": "Fri, 18 Dec 2026 07:47:37 GMT",
+          "fuente": "Europa Press",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSl9PVGhtWFVBdEE4OXM0TUNOVUM5ZlctMkNRaXdhYW5YaUdSMEFhUHF2czBlMnI0ai1ObUtUdUVuTnlCU0U5TGVvaTYwREZsZnJCMEFPVEl1MnJEQTRMQkdXUktqNUg5VFlHZzMxdkdUNEFJcGszU3R1b25Pb1NLaENEUGVmamw3cTF1OHNVWVdQUW8wekk0Z2QwVXBkZS1qWmpIZVJOV3Y5ZE5KZi03TW5MWUxnOXRpbmxCVi1ranRINWZOQzA4YlJ5V2lhTzJtRXBvSFFhclpjckNJWUFib0VtLWtvbG9yREVRa21VQQ?oc=5",
+          "fecha": "Fri, 11 Dec 2026 08:00:00 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-18T07:47:37+00:00",
-      "score": 0.2258,
+      "fecha_mas_reciente": "2026-12-11T08:00:00+00:00",
+      "score": 0.1733,
       "id": 10
     },
     {
@@ -293,6 +289,25 @@
     },
     {
       "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Itinerarios marítimos continúan siendo alterados por congestión en principales puertos del Reino Unido - PortalPortuario",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "PortalPortuario",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS1BVeWhwTnZsWlpkNk1Zb3NwalZ1SndRM21qck00b0RBcGJ0aUczamVkZUNmZEJNUTBQckpRYkJ4VjN0RXBhLVNKaGUtdnFtNGpsUnNjVE5jSDY0eE5ZcVgxbkdDRFFUUVFiejEtWFctamNMbkowcG9iX1lMWUhaSGNGaE5PcUtTaWtEYjJpVHc5R2lfVzUxaXhUZk9DQkNsN0ZTT2oxUEwta2NSMHJqcjlPbnhiNk9nOTI3VXhvdEhWak5LRFoyMkZR?oc=5",
+          "fecha": "Thu, 17 Dec 2026 21:30:34 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-17T21:30:34+00:00",
+      "score": 0.1702,
+      "id": 13
+    },
+    {
+      "tipo_evento": "congestion",
       "ubicacion": "Buenaventura",
       "severidad": 2,
       "resumen": "Congestión portuaria en Buenaventura: buscan evacuar 110.000 contenedores vacíos - Blu Radio",
@@ -314,18 +329,18 @@
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
       "score": 0.1099,
-      "id": 13
+      "id": 14
     },
     {
       "tipo_evento": "congestion",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "Transnet implementa medidas urgentes para reducir congestión en Durban Gateway Terminal - PortalPortuario",
+      "resumen": "Transnet Rolls Out Urgent Measures to Ease Congestion at the Port of Durban - Data Portuaria",
       "actores": [],
       "fuentes": [
         {
-          "fuente": "PortalPortuario",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHB3OGYzTThrbTNZaURYdU9OeGNhUmdfRGxIUjd4dU02NDIydWFQN3FzSnVFa29BQzJoUkV1VkliXzJCamRMVTRWV2g0R2JVRlh1X0M5cUhpY0F5NGlTMDNRU05oRnliVTBuTDdMY2oxRzJaS0o4Wk9QdE1XMUpUTmRndUtBQ0xXQlFGS2tfQ01KVU1XUFJJYmpGQ0xVNllMLVl6TEx2RzlzUE1LQzZrdlUyR2w5QQ?oc=5",
+          "fuente": "Data Portuaria",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkxqT2hCQ2lLZ2l6WDM4VktJa3VGWVZVUFh0dmdFNnZZNzBqRnhKWmxVcmZaelFnZkJYWE1lenJjTXVIcUttN0JWTkZpSDUtUnlNbmZOemJsNzJDcGw4Ul84a2ZqbkpPS3hUcnRsUDN4TlV0QmdNS0xoXzdiR1hzbUtFVWVfd0JCTGZHTUVzNlM5Tlc5Z1liWVhIbUtHZGFPdHIxa2RSZVFtcW9aSm43cDRqRkhxVExlS3JfMnU4RQ?oc=5",
           "fecha": "Sat, 21 Nov 2026 08:00:00 GMT",
           "origen": "google_news"
         },
@@ -339,7 +354,7 @@
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-11-22T01:15:49+00:00",
       "score": 0.1099,
-      "id": 14
+      "id": 15
     },
     {
       "tipo_evento": "paro",
@@ -358,7 +373,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T15:33:47+00:00",
       "score": 0.104,
-      "id": 15
+      "id": 16
     },
     {
       "tipo_evento": "bloqueo",
@@ -376,25 +391,6 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-07T07:00:00+00:00",
-      "score": 0.104,
-      "id": 16
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 3,
-      "resumen": "Una huelga general sacude Italia y afecta al transporte en protesta por el coste de la vida y el rearme - Euronews",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Euronews",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkE4dDJ0ckp4NnVzM3NqN0s5MzFjaTZRbk9jSlJCaTI4Q0xyR3VoTmd6eURYY1hJSUQ5T2FyeUFmTV9zMjhnYm1XemxkNGpzMWNEM1lzMm9VdDlRNTd1aHNxM21hRlk2SjlUVVpNMXpLemdsTHhzNEQ0QnRyWGNqSDhOelJHbkNWLWM0ekJKQ1laVHFsZ3hOdlZvdHlaWjlqdWh2M3lKalFpLV9USDBCSHo1WjhELWNmR1JjVzk4SHU3bUk?oc=5",
-          "fecha": "Fri, 30 Oct 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
       "score": 0.104,
       "id": 17
     },
@@ -435,7 +431,7 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-15T14:00:10+00:00",
-      "score": 0.0873,
+      "score": 0.0764,
       "id": 19
     },
     {
@@ -522,25 +518,6 @@
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "Vigo: Policía Portuaria salva vida de estibador que sufrió paro cardíaco en Terminal de Guixar - PortalPortuario",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "PortalPortuario",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOU5zUUV5aUdOMEtCTVl5Z2FydF8xVGlMczRRdUFtQ0VJQzM0anJkTEFFQkFmenZJTVE1aGRVb3FMMEd3MUZneldVdTRuNjhIQXlMMWM4R1FpaG85VnhGN0V3N3dXMUFxRU9FSVQ3R3Z5b2wyR0pqY1JMcVRob21UTENUcmZHOS1RRHlNRGF5RmJuUnFzTHRQcHJ4UkZkQmsyeDhZTlRUTGptVlBQMTlmREVhUElVQUFhVDdFTWpXT0U3UQ?oc=5",
-          "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 24
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
       "resumen": "Paro portuario hoy en Uruguay - Prensa Latina",
       "actores": [],
       "fuentes": [
@@ -553,6 +530,25 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-21T07:00:00+00:00",
+      "score": 0.0693,
+      "id": 24
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Vigo: Policía Portuaria salva vida de estibador que sufrió paro cardíaco en Terminal de Guixar - PortalPortuario",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "PortalPortuario",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOU5zUUV5aUdOMEtCTVl5Z2FydF8xVGlMczRRdUFtQ0VJQzM0anJkTEFFQkFmenZJTVE1aGRVb3FMMEd3MUZneldVdTRuNjhIQXlMMWM4R1FpaG85VnhGN0V3N3dXMUFxRU9FSVQ3R3Z5b2wyR0pqY1JMcVRob21UTENUcmZHOS1RRHlNRGF5RmJuUnFzTHRQcHJ4UkZkQmsyeDhZTlRUTGptVlBQMTlmREVhUElVQUFhVDdFTWpXT0U3UQ?oc=5",
+          "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
       "score": 0.0693,
       "id": 25
     },
@@ -736,25 +732,6 @@
       "tipo_evento": "bloqueo",
       "ubicacion": "Colombia",
       "severidad": 2,
-      "resumen": "“La protesta pacífica es un derecho, los bloqueos no pueden ser la vía” - Defensoría del Pueblo de Colombia",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Defensoría del Pueblo de Colombia",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3o4YWZxdllzTkhoakphR01RZXE5alo4ejQyRnNUem9CelVZT1VNV2kxeW51LS1qX1V0TGp5VUd6Qmxidl9mRGRfS1lZX05PS2FrZEgwU2JMYkFQOXFvSjRWMHYxMEZ6LUkzR1hYMnJnNURINzlGT3YzWDVHdGNMYXJvcjl2UGZBUEs3RXB4NjA2Q2s5bS1iMGJOOUlabWtHMnBYUE5WX3V6ZVVHdWV6XzdqUzBZR3JhcVV6cmhoVQ?oc=5",
-          "fecha": "Tue, 29 Sep 2026 14:02:09 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-09-29T14:02:09+00:00",
-      "score": 0.0693,
-      "id": 35
-    },
-    {
-      "tipo_evento": "bloqueo",
-      "ubicacion": "Colombia",
-      "severidad": 2,
       "resumen": "Gobierno De la Espriella confirma que tomará medidas para evitar bloqueos en vías de Colombia - Valora Analitik",
       "actores": [
         "gobierno"
@@ -770,6 +747,25 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-13T07:00:00+00:00",
       "score": 0.0693,
+      "id": 35
+    },
+    {
+      "tipo_evento": "bloqueo",
+      "ubicacion": "Colombia",
+      "severidad": 2,
+      "resumen": "“La protesta pacífica es un derecho, los bloqueos no pueden ser la vía” - Defensoría del Pueblo de Colombia",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Defensoría del Pueblo de Colombia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3o4YWZxdllzTkhoakphR01RZXE5alo4ejQyRnNUem9CelVZT1VNV2kxeW51LS1qX1V0TGp5VUd6Qmxidl9mRGRfS1lZX05PS2FrZEgwU2JMYkFQOXFvSjRWMHYxMEZ6LUkzR1hYMnJnNURINzlGT3YzWDVHdGNMYXJvcjl2UGZBUEs3RXB4NjA2Q2s5bS1iMGJOOUlabWtHMnBYUE5WX3V6ZVVHdWV6XzdqUzBZR3JhcVV6cmhoVQ?oc=5",
+          "fecha": "Tue, 29 Sep 2026 14:02:09 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-09-29T14:02:09+00:00",
+      "score": 0.0693,
       "id": 36
     },
     {
@@ -782,12 +778,12 @@
         {
           "fuente": "Pulzo",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHl4R0RCVzg0RU9JenhlSkVNcWZPUElhWjNqdi1MSEg2Mjl6T29nVnJBZmd4aXNFVjlNYXVVZWNzTi01THJNX0lMZ28xUm91QUV6WVctNHl0WVhQTkJrbEdRY19EclQ4Q0gwR0QydC14aTkzbXEtbE1EMFdQYXN2NnZTT3FWZGNhN21XRVkySzA0d3h4aVNoeUlzZWplX09GZWhJQXdiejBRMG9pYWfSAbMBQVVfeXFMTWpBdEVKY0NJRUFoeUVYaGNZbVRlSmZXeV80alBjeENEc2haWWFjU1FJaU5rRGVYQXMwS2xTM2dzRGExY2Z0MVhFX0JHNGNPWGhmRGsxdXI0T09rWVdUMEJJMVNWT3Z5RDAwdkQzUEtuSThId3doQlVCWnlpdW51dmtJTmUzTUxVbmllQ3VWaG4ybGlybTR0YjRTLUpSb1huYUk2LVdwVDBwR3FZYVI3LVRGWm8?oc=5",
-          "fecha": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "fecha": "Thu, 19 Nov 2026 15:08:49 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
+      "fecha_mas_reciente": "2026-11-19T15:08:49+00:00",
       "score": 0.0693,
       "id": 37
     },
@@ -870,6 +866,25 @@
       "id": 41
     },
     {
+      "tipo_evento": "paro",
+      "ubicacion": "Bogotá",
+      "severidad": 2,
+      "resumen": "Paro nacional del 19 de noviembre, Abelardo de la Espriella recorrió Bogotá y advirtió que saldrá “toda la fuerza del Estado” si hay bloqueos: “La violencia no es un derecho” - Inf",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPQVNPQ2JUaXdqTnpjQ29YOXhDdWtzMWhyeDJpajVnRklfWEJZbFdweUs3dnhwN3BEaE1uY1VkX3dHVDVBUUgwTWpRR2dVX0F2Nm44OUVmOWoyUVpJWFFxcTA1Y01tektvYk0tZHA4NXJybHgxX095Qnh4ZHpkV183Y3VxSFFZalNUMzZsdl9sbDVqOTcwRDYyeGhPUklRRVI1aE8wNHl2blNnUDlzNWRvc0s3OGJqR0pGY2MtYUJWRW5xR0hJd3FTUkhGMDY5LUVNM3FpZEZKeFZwZXN4T1Ffc1ZzZkNfX1VmVUZfOGdmUlNkMVBza1hnbW9CeTVFYk05VUZJN0p5YU13eE9WalhtakpxRGttczNweDFNcFllN3lNaHBfR3h5SC1ZWkhxVDh3R1BQNk1Xamd5UdIB1AJBVV95cUxOcXZwUzFKNmh0U0N3MzJjZXZyZGs2cTZRaUtZdm5nZ0RMYzdJYkJ2S0hrXzVqaVZaYjZINFJCdUw4M1Y3U3JfelhUYTdMMjJfQlR0R2RMQVdvSlJ4NWwwaVJYX2FrdWlISHhuRkN1V3hBYjB5ZFJnSUVaV0dyMldkQ3VVa1llVmZoa0hLQ2lEeHlFdEdEZTFpYTNSYzJoQWtkNi1iNURZRlZodUlSM2tGbzR4elQ2RzFoLW1hM2o2el9YaldhMWRMYmo4MmZHMm1ucWV3RXpJTFZrdUI4aGowTGp5Y0NRTUFxUkN1RHZvZFZOeXdxN09adFh5UG9Xa3BRUGstQzg0QzlhbFBDVEh5Y25rZ1IyWFduNk1xVlJtdUQ4VF9qaHlfUWl2X21JQlozZlZRMF91c0lZd3F4WWY1d0lubVJIenRjMTh1UWJkbzY5WFBv?oc=5",
+          "fecha": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
+      "score": 0.0693,
+      "id": 42
+    },
+    {
       "tipo_evento": "congestion",
       "ubicacion": "",
       "severidad": 2,
@@ -886,7 +901,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T18:56:50+00:00",
       "score": 0.0693,
-      "id": 42
+      "id": 43
     },
     {
       "tipo_evento": "congestion",
@@ -904,25 +919,6 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 43
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "¿3,6 millones de TEU atrapados? la congestión portuaria neutraliza el regreso a Suez - MasContainer",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "MasContainer",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzdHMkdoaG1GWDlUOGJSeGRfeUhUMTRzb1gzOE9RYml2eHFnU0JjWl9MNVlhY1JVTUl4U2s1Vlgyc0tlTmtMWVRLWURvLVMyLXhJR2lERjNNTkgxa1VDUzEyZURHYklvMEl1OTZVaU93em9tZi1WNkN4UlRuS21JSDVSd2xOZjdMYjRQUkh2T1pHNDdJeWZvbWpKdDhaTTdEMmhUbHhFZW9Xbk0?oc=5",
-          "fecha": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
       "id": 44
     },
@@ -968,18 +964,18 @@
       "tipo_evento": "congestion",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "Congestión en puertos asiáticos altera los itinerarios de portacontenedores a nivel global - Mundo Marítimo",
+      "resumen": "¿3,6 millones de TEU atrapados? la congestión portuaria neutraliza el regreso a Suez - MasContainer",
       "actores": [],
       "fuentes": [
         {
-          "fuente": "Mundo Marítimo",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY05qZHRpcmFlcE5ObF9vS1k0bWNKU1p6N0tBSll3Z1RHQUhfMDZ5SGhmal85VGN4dDhWWXN0VGZ5Z0tWR3BMN2k4SVJkcElodmI3NXdTRFlQSkN1ZGhpTm5zemsxRjVnOFhWeEhCVTJ6a3NaY2kyejRKUE9ZdzJycUNnbnRnM1VJWUtIXzdwR3EybFpTdTREUlZLT01UMlA5b2g2dE9uZHpIWFlMZUhJeERKVm1MZXdDY043M2doeDdJSmgxZlA4?oc=5",
-          "fecha": "Mon, 19 Oct 2026 07:00:00 GMT",
+          "fuente": "MasContainer",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzdHMkdoaG1GWDlUOGJSeGRfeUhUMTRzb1gzOE9RYml2eHFnU0JjWl9MNVlhY1JVTUl4U2s1Vlgyc0tlTmtMWVRLWURvLVMyLXhJR2lERjNNTkgxa1VDUzEyZURHYklvMEl1OTZVaU93em9tZi1WNkN4UlRuS21JSDVSd2xOZjdMYjRQUkh2T1pHNDdJeWZvbWpKdDhaTTdEMmhUbHhFZW9Xbk0?oc=5",
+          "fecha": "Mon, 23 Nov 2026 08:00:00 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-10-19T07:00:00+00:00",
+      "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
       "id": 47
     },
@@ -1003,6 +999,25 @@
       "id": 48
     },
     {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Congestión en puertos asiáticos altera los itinerarios de portacontenedores a nivel global - Mundo Marítimo",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Mundo Marítimo",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY05qZHRpcmFlcE5ObF9vS1k0bWNKU1p6N0tBSll3Z1RHQUhfMDZ5SGhmal85VGN4dDhWWXN0VGZ5Z0tWR3BMN2k4SVJkcElodmI3NXdTRFlQSkN1ZGhpTm5zemsxRjVnOFhWeEhCVTJ6a3NaY2kyejRKUE9ZdzJycUNnbnRnM1VJWUtIXzdwR3EybFpTdTREUlZLT01UMlA5b2g2dE9uZHpIWFlMZUhJeERKVm1MZXdDY043M2doeDdJSmgxZlA4?oc=5",
+          "fecha": "Mon, 19 Oct 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-10-19T07:00:00+00:00",
+      "score": 0.0693,
+      "id": 49
+    },
+    {
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 2,
@@ -1018,27 +1033,6 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 49
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Perú: huelga de transportistas de carga de 72 horas bloquea las principales carreteras del país - World Socialist Web Site",
-      "actores": [
-        "transportistas"
-      ],
-      "fuentes": [
-        {
-          "fuente": "World Socialist Web Site",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BU09OU0pKb0ZqQWVDc3YyLWIxaTEyRGpILVdxcHZleFJHRHdkc3VQYndJdE5OMlZkREhNRmRodjNrQV9zb1RpVmZRQ1dOZEJFcUcxRXpVVHFBRmRNbk55Wlp1eUZnNUk0?oc=5",
-          "fecha": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
       "id": 50
     },
@@ -1067,6 +1061,46 @@
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 2,
+      "resumen": "El paro del transporte en Bolivia cumple tres días sin acuerdo y el Gobierno modifica la fórmula del precio del diésel - Infobae",
+      "actores": [
+        "gobierno"
+      ],
+      "fuentes": [
+        {
+          "fuente": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYjJmODZ0R2VSdHNZZ3NkRWEtME9uMjJHeUdmc0hVRU5XTk5FMWZId0cxOURSY09ISE9jRWlMR0pQUTl2WTE0OVh3NjBRQUhUaU42YkQwWlVfQ240NXhfZVBIRlR0SEJ4Uy14VXcyeVdEMkt1aVYwdGR5YTJ2MllrN1hFNWhnRlI3ZTI1eW4xMTAzUzZRWkw2Qm9JcDBqa3BUWlFncUE4N2tRNy1HdkVQOWpUc2pmN3h4bk1DQXFUekpIa3lZdEVlb3JOdTJtSEJWME95QThDT1dHajd5aWJJZmdsTU51NE91Y0hpTVpoYk5BZnV0bkNGdVc0bjBOV2t3cVNiNlRPanHSAaMCQVVfeXFMTmZqaTZiam5lZm5ZSDI1ZXVNUW9JdDdaQ1YzOTBjQjlTMVcyY0dDSmF0bjc0SHFfOHh0eHhVSThtZTdYRXpXaE1IblRLTDFfcDZPQzk4SHVmeUJWblRSQlk1MXZ4XzNYUHJpSC00djI5N0hkSWEzN19LUWNWNG9XdFRoZUlIVUxFeUlpM1c1OW9XY04xVUt3R0VLMWFSNFFrRUdpQjhQUFZLcXdLY0JiT0dvZGZ5ZlVkWl8zYmo1NG9KQkZzTkM1OFJfUUFOWDJ6ekZ6Unp0SUdUZ3dGS1dMRFRHNzdUTXZSWHpfZXN2MWdlQnh3TUZ6QjNyVi1sVXVFSmllWnFVNEZ5ZXpPTjZDVUt2NEUtWFRiRTZZYS1rTVdhZl9j?oc=5",
+          "fecha": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-02T08:00:00+00:00",
+      "score": 0.0693,
+      "id": 52
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "El transporte público de Bolivia va a la huelga por una nueva subida en el precio del diésel - EL PAÍS",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2ZUTUdwWTQyUFhIX1ZxRkFlcXczN09sQ1dNR0preXVaY0wxRHl2SUJrX2NwUllXbU9hUTZobDFuSVhxcVJqcmgyYmRUcVdoNzRPSlNnZVQtTzAyaW0xWWQ4cUlyTlhrX2JvODduX2o5WXl2VlJaRHAyWThhS010eG0yVVdEN0VucFhrZVBfUnBHSFkxNFFSRThxOGxRZ000ODRTTkNobVlhaEVDVjJsVURNOGlCd0lUUExUUFNlN2hFU1RkUW5yMXNBYm9FQmVo0gHkAUFVX3lxTE1BSFpHN0FTYkt0R2FjbUpZajhVMDVKM3pBaWRna1ltdG1aUUFoWGVIcWhwZlY5NDlmMGlKZVB5V1pSTnhEYmNxSWNHVi01Q0pnbE13aktoejlQeW1pQ2FmZUsxQVVtRlNGcW53azA2dkEyUjJxN0FOcUltcTUtZ2cyYW55Y1E2VG9tUU5kdFpVOXJsN2Q3WDZaWXMxRDdYQVhyMWR4bjhLZmw5dGdaVl85NEtuTENaRUNvXzdkZEk3QUZzM2VNeFE0bjljOWFtbDRMeHI5b0l0T0V4dF9pZHFWOVp5aA?oc=5",
+          "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
+      "score": 0.0693,
+      "id": 53
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
       "resumen": "Independent Truckers in San Antonio Demand Respect as They Accuse 7 Companies of Refusing to Negotiate Amid Indefinite Strike - elciudadano.com",
       "actores": [],
       "fuentes": [
@@ -1080,26 +1114,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-03T08:00:00+00:00",
       "score": 0.0693,
-      "id": 52
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "General strike paralyses Catalonia with 50 road blockades and severe rail disruption - todoalicante.es",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "todoalicante.es",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmE3MkJOakZhV1h2a3pyOGdjTGlpVHhGQUp1ZVJ6V0hNdmx1dlhfbHFlY21RMTZ4QTlBdGJoQlVGX1JkdzlBa2FtNmFGVVc1d0luY2gtZFNCMjZzNWtsTmlWZWJudlEzcW9BTXZ3OE5JN21Ld2FpeGFjREF3MWVXYXFNejRiNGVPNGRmQ19mMTlIWmRMMkpOWdIBngFBVV95cUxNVXlDUTl1VDRWREJxTDV6bTZtel9MRUhsaWdZMkUyMW9lSUFpb0ZLZ3NsZlg4Y1ZJelpBLU0zd1NsVVNZSDJPMGx1NlhwaW0xcEVEcXVYcy1qdUxCWHp4Mjk0MXFERGdjajBEdU1ZU0ZWeE1pRkJkdjJZeGZhekNrVms0ZGxKaG5fbFQyWVJ4Sy1Lb1pDOHlfZ2hIQUVSQQ?oc=5",
-          "fecha": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 53
+      "id": 54
     },
     {
       "tipo_evento": "paro",
@@ -1118,7 +1133,26 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-19T07:00:00+00:00",
       "score": 0.0693,
-      "id": 54
+      "id": 55
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "General strike paralyses Catalonia with 50 road blockades and severe rail disruption - todoalicante.es",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "todoalicante.es",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmE3MkJOakZhV1h2a3pyOGdjTGlpVHhGQUp1ZVJ6V0hNdmx1dlhfbHFlY21RMTZ4QTlBdGJoQlVGX1JkdzlBa2FtNmFGVVc1d0luY2gtZFNCMjZzNWtsTmlWZWJudlEzcW9BTXZ3OE5JN21Ld2FpeGFjREF3MWVXYXFNejRiNGVPNGRmQ19mMTlIWmRMMkpOWdIBngFBVV95cUxNVXlDUTl1VDRWREJxTDV6bTZtel9MRUhsaWdZMkUyMW9lSUFpb0ZLZ3NsZlg4Y1ZJelpBLU0zd1NsVVNZSDJPMGx1NlhwaW0xcEVEcXVYcy1qdUxCWHp4Mjk0MXFERGdjajBEdU1ZU0ZWeE1pRkJkdjJZeGZhekNrVms0ZGxKaG5fbFQyWVJ4Sy1Lb1pDOHlfZ2hIQUVSQQ?oc=5",
+          "fecha": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
+      "score": 0.0693,
+      "id": 56
     },
     {
       "tipo_evento": "paro",
@@ -1137,7 +1171,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-18T07:00:00+00:00",
       "score": 0.0693,
-      "id": 55
+      "id": 57
     },
     {
       "tipo_evento": "paro",
@@ -1156,26 +1190,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 56
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Champion Iron Gets Second Strike on Pay Report as Shareholders Back Board - TradingView",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0MxSFl2ZHFVZTRsOVZWb1RUbzFYMnhKWnRHelZ5cUJaV0QzUzBnUEZ2d3R2VF9Bc1k2X0xNV3FWRkFsZi10eFR6ZG9IY1NSTTJieU5ZVWVsckZtYjFONmR6UFdmQWlPTEpoNURiQWhhOVJYWHZLMGluSkJfT3V5SkFUNW90aHllVXdtYXhLMXFIM0E1Y3MxVXBoYVUxVEZxZXhKSC1HQkp1Nk1MVlN2eUFCQWgzREFRZm14dW1GZnFfVHdrZUNMTURMS3M5UQ?oc=5",
-          "fecha": "Thu, 27 Aug 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 57
+      "id": 58
     },
     {
       "tipo_evento": "paro",
@@ -1194,7 +1209,45 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 58
+      "id": 59
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Champion Iron Gets Second Strike on Pay Report as Shareholders Back Board - TradingView",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0MxSFl2ZHFVZTRsOVZWb1RUbzFYMnhKWnRHelZ5cUJaV0QzUzBnUEZ2d3R2VF9Bc1k2X0xNV3FWRkFsZi10eFR6ZG9IY1NSTTJieU5ZVWVsckZtYjFONmR6UFdmQWlPTEpoNURiQWhhOVJYWHZLMGluSkJfT3V5SkFUNW90aHllVXdtYXhLMXFIM0E1Y3MxVXBoYVUxVEZxZXhKSC1HQkp1Nk1MVlN2eUFCQWgzREFRZm14dW1GZnFfVHdrZUNMTURMS3M5UQ?oc=5",
+          "fecha": "Thu, 27 Aug 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
+      "score": 0.0693,
+      "id": 60
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Counter Strike VR este fin de semana para Meta Quest y PICO - Real o Virtual",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Real o Virtual",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWU1zOGw4bjFsX3JlbGxCV2ZCdTFacmJuMExYb3J0Z2s5WkJ1d0xVZ0tIQW1XNUpVb1MyUWgwQ0VTTjJGLXQ0bWlLUzl0X19ib3UteGJudzRHYVFZN2hrX0JKMi04V0Rkc1o4eC1Oa1M0NFZJeTR1RHQzNnl2M1Z4N2VlYXFnVnlkeUJfMm8tQnBuZG1ZRVRZcA?oc=5",
+          "fecha": "Fri, 09 Jan 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-01-09T08:00:00+00:00",
+      "score": 0.0693,
+      "id": 61
     },
     {
       "tipo_evento": "congestion",
@@ -1217,7 +1270,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-10T08:00:00+00:00",
       "score": 0.0693,
-      "id": 59
+      "id": 62
     },
     {
       "tipo_evento": "congestion",
@@ -1236,7 +1289,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-20T07:00:00+00:00",
       "score": 0.0693,
-      "id": 60
+      "id": 63
     },
     {
       "tipo_evento": "congestion",
@@ -1255,7 +1308,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-31T04:02:57+00:00",
       "score": 0.0693,
-      "id": 61
+      "id": 64
     },
     {
       "tipo_evento": "congestion",
@@ -1274,26 +1327,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 62
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Transnet Rolls Out Urgent Measures to Ease Congestion at the Port of Durban - Data Portuaria",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Data Portuaria",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkxqT2hCQ2lLZ2l6WDM4VktJa3VGWVZVUFh0dmdFNnZZNzBqRnhKWmxVcmZaelFnZkJYWE1lenJjTXVIcUttN0JWTkZpSDUtUnlNbmZOemJsNzJDcGw4Ul84a2ZqbkpPS3hUcnRsUDN4TlV0QmdNS0xoXzdiR1hzbUtFVWVfd0JCTGZHTUVzNlM5Tlc5Z1liWVhIbUtHZGFPdHIxa2RSZVFtcW9aSm43cDRqRkhxVExlS3JfMnU4RQ?oc=5",
-          "fecha": "Sat, 21 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 63
+      "id": 65
     },
     {
       "tipo_evento": "congestion",
@@ -1312,7 +1346,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 64
+      "id": 66
     },
     {
       "tipo_evento": "congestion",
@@ -1331,7 +1365,26 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-05T07:00:00+00:00",
       "score": 0.0693,
-      "id": 65
+      "id": 67
+    },
+    {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Transnet implementa medidas urgentes para reducir congestión en Durban Gateway Terminal - PortalPortuario",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "PortalPortuario",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHB3OGYzTThrbTNZaURYdU9OeGNhUmdfRGxIUjd4dU02NDIydWFQN3FzSnVFa29BQzJoUkV1VkliXzJCamRMVTRWV2g0R2JVRlh1X0M5cUhpY0F5NGlTMDNRU05oRnliVTBuTDdMY2oxRzJaS0o4Wk9QdE1XMUpUTmRndUtBQ0xXQlFGS2tfQ01KVU1XUFJJYmpGQ0xVNllMLVl6TEx2RzlzUE1LQzZrdlUyR2w5QQ?oc=5",
+          "fecha": "Sat, 21 Nov 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
+      "score": 0.0693,
+      "id": 68
     },
     {
       "tipo_evento": "congestion",
@@ -1350,7 +1403,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-26T07:00:00+00:00",
       "score": 0.0693,
-      "id": 66
+      "id": 69
     },
     {
       "tipo_evento": "congestion",
@@ -1369,26 +1422,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
       "score": 0.0693,
-      "id": 67
-    },
-    {
-      "tipo_evento": "bloqueo",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Puerto Iquique activa plan para enfrentar congestión por bloqueos en Bolivia - Agenda Logística",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Agenda Logística",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdUZDX3ROSktmVHZ6WWZOdUNjS3RSYVQwbW5lUC1ORUREaVNVWi1lSVQxWUp3TTRiUjVQVWVjNFNOZTJQZk1TZ2VuVXd3MUEzOC1vNTJReVQ5US0zbW43ek9WYkxjbDVuNG1lT3Y2bjR6V1pZOUViMWNpVXlwMGV3MFFlSFNVc2RKck9MQUFHUm91MU9OVm9ROWtuY1hJX2hxT0xWVk9VX0p3R0dwRllTWGJJblFJdkRMMGRwZTVRc250R0xUa0pvV1lFMk5MREZUbTFTRGpBeURTTlpnY3RDRUl4aUJ0RHliUjdUOQ?oc=5",
-          "fecha": "Mon, 22 Jun 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-06-22T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 68
+      "id": 70
     }
   ]
 }
