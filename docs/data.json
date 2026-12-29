@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-28T15:59:59.876546+00:00",
+  "generated_at": "2026-12-29T01:39:11.784058+00:00",
   "sources": {
-    "google_news": 120,
+    "google_news": 105,
     "bluesky": 0,
     "mastodon": 0
   },
   "errors": [
+    "google_news['cierre puerto']: HTTPError: HTTP Error 429: Too Many Requests",
     "bluesky['paro portuario']: HTTPError: HTTP Error 403: Forbidden",
     "bluesky['bloqueo vias Colombia']: HTTPError: HTTP Error 403: Forbidden",
     "bluesky['puerto Mexico congestion']: HTTPError: HTTP Error 403: Forbidden",
@@ -30,8 +31,46 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-27T18:00:04+00:00",
-      "score": 2.5225,
+      "score": 2.1943,
       "id": 1
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB, NVDA in Focus - TradingView",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNWM3b3dySWNzWDctaHBmWWZyTm01MGNaVGk5SmVUanZ6VkhadW1lX3FGdVBVQkpLem02ZjM5ZlVzc0h3VGJOel9iNHB5eEFmVUgyRlk0cEZIRnNhc2VCYWJpbFF6TXF2dDhoZ1hVS3h3UE43Tm5GOTB4MFpVSmx6aTlHRldvWlFWd08wSVktZGRIUkFLXzBzUEpCclNGTDEyMTJzb1REQjQ3UnUyZHNWVEgxRGpHMlEySGctR1RnUWM1cXVCNVZncGhkRlBjajRrX1gzVnJhdnNBbkNHMVRFcDh1LU4yN1AwSUd4WXh3bnFEU054RVJ3cURMQmQ4Tnpk?oc=5",
+          "fecha": "Mon, 28 Dec 2026 10:15:37 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-28T10:15:37+00:00",
+      "score": 1.11,
+      "id": 2
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba - TradingView",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVW9fZUl1WmtoTlNuS2NOS2QwXzRqclMzbjhNOElRbFN2ZWpoMkFFOUcyTXNqOFpOZ3piT1BzNU9XWGVScXVzbWZHOWhiLU1GQ3ZfQnVjU1poU21aa0RhM0wwR0M4NUNMbXFSNlhsYUx1M2E5aVpIVzAxdVM2Ynhvejd1R0tKNFdjLXZsQUM0RDlocXE3RUotYjlYeFV5NWNFcndQbV9icjc0LVFPbHBTeDdvUVJMb1ZpZHhsMk5qMWxUWE0yR1o5T2FpS2p2ZWhKcXlYc3lRdUQtcXp1a1Vfcm9ZRnZ3cUxBT3M4czRjU2N2QmptaEtiVW85LXJBNWZ0Z0YtRg?oc=5",
+          "fecha": "Mon, 28 Dec 2026 09:41:53 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-28T09:41:53+00:00",
+      "score": 1.101,
+      "id": 3
     },
     {
       "tipo_evento": "congestion",
@@ -57,35 +96,22 @@
       ],
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-12-25T01:00:43+00:00",
-      "score": 0.6257,
-      "id": 2
+      "score": 0.5442,
+      "id": 4
     },
     {
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 5,
-      "resumen": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno - El Mundo",
+      "resumen": "Los transportistas desconvocan la huelga de Navidad y anuncian un paro indefinido a partir del 15 de enero - Antena 3 Noticias",
       "actores": [
         "transportistas",
-        "gobierno",
         "sindicato"
       ],
       "fuentes": [
         {
           "fuente": "EL PAÍS",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGdvcGZkMFppRTNabzdjNWNGUmR5TUNHQUUzc0RwUHZZZFBTbFVGQkIwVUFsdzhiaW92N3RmcEdKQ2U2azlPeGE2eHl6blJ4d0U0OHRyZkhTNU55UThWcDllTGRFSU5IcDFOQS16dXVRYWN2amRRUERxd1VpMGZ2LXp1TzFtQ0dWQXBQVmhXWmV3OXZCTDlJWHo3UF9MaVpaOExQVEFGUnRCS1dsOFJ2dnhCcm1STmtBSEdLU3NXaVdNQdIB1gFBVV95cUxQejQ0bkJPQTlsX3Mwa0RSblMzYkNyM3diVkRiWVlZbmZ5bmEtUFdhaEtBb2QwN2N2VllxOC1aQUo1ODIxTW83UXU3b3AzRkotYk9sNmtjcFh4X2g3QjQtd2lvZ2dBTTV0WE45RkphSjZyQ3pkMHYzd244dG1iRFBNMlhGT2tKMDVfdHRKZWRkbndCUHJhU3A1bzgwYjBwRzkyYTJfSU5KTmRMZjNMZEtacllnUHloUzAzN3RMMUI5MHo5eWZneFpXRTZaY0RQWjYyZGxIbER3?oc=5",
-          "fecha": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        },
-        {
-          "fuente": "El Mundo",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIbjZKdlJlZ0dOX2lVa05NZ1dmNE5TODhMZmtTZGFFejNRRzcxc0NJdEFxRWhmSzl2azhRNVpGVld6ZGwxb3Rib1VaeGlmckRSVThRLUdHZnBMRzZHcWcwQXVCUVNURlpfbzBTM2NJYTFmeHNyRWRYMTF0YnLSAXxBVV95cUxNVGlzN01TUmlkUEVRaDFITEZmcEdad2JIN2FwbjZWeGV1Ym5QRERvM2I3VHJfTzdCMERZR24yVEVfV1lYOEhvcS0yaUpDZklmdWo5TVFBeWplYUlMa011Unc2QzNqYnkzdmdkOF9ySDkxVWJnaVd5T2tkS1Zx?oc=5",
-          "fecha": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        },
-        {
-          "fuente": "RTVE.es",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
           "fecha": "Wed, 16 Dec 2026 08:00:00 GMT",
           "origen": "google_news"
         },
@@ -98,6 +124,12 @@
         {
           "fuente": "El Debate",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcXNXTmxXLTBoSkJuV3Y5LTl5QVo4aV9zT0RMT0NwZlNKcVFsMldBdURoZE1ld0lqaXR6WmJvNlVaQ0lLaUctOGVlMkpobzFRTndYelhqTHVweEhVandSZ3RZMEpaR2ZIREo0eXNta1U3LVBheWlxVzdiRVQ1cXUwYzRtdEgwdXhoT01Md1RwaVkyY3QzVWRQSWoyeWVrbUo1NnJXYjE3aHQyaFVJV2h4cEJYdHFldGFYSVphYUgyZ0VIek5fU0Z2QlZvYzlWTzRY0gHWAUFVX3lxTFBkamo3b1ZZRWpqQ2pGM1VrUjRRamFnZUFnS00tc0FjQzNQY3NXZTU2SGxmdXZucGZFdWRUcldBYWN2R3VSVG1SYnk3MWNYVjd0X2Y1Z0RyckludnY3Y044OGE1aFB1UGhxSlRrSG5BS2VJTlUyc09YQ1RBXzNUQllVb1dUTGJXUzVVZ1JEM3pGTks2Y1JDRmZ5ZGc2dElzWTUxclgzZFRueDR5Mk9ZQjRKTi1VaGhuTnNhT0dMNW9DM2U0OGJnZDlEX1ctRURyaGpkamd0eEE?oc=5",
+          "fecha": "Wed, 16 Dec 2026 08:00:00 GMT",
+          "origen": "google_news"
+        },
+        {
+          "fuente": "RTVE.es",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEQzSEJnWV9iSXQ5TThZdU9HSnBCRDM0T3oxU0JCN1R3R3J5OUg5SjY5R2cxck5Yd2dWVGNmTEZ2UU1JRmc1bWFkdHE3WFZVNHhHM29UcjliNjV2RUdXOGdUakVtbDZWZERQa3B6UEh2cnlaWVhrb3VtQzZlZ1hZRWR6cW1QY01sUFRvZHlOY3RURUVrckkyOGNCRjYwSGZfdXJXaGZUeHdzM1pvRU54ZjdybE9tSDFWMWpz?oc=5",
           "fecha": "Wed, 16 Dec 2026 08:00:00 GMT",
           "origen": "google_news"
         },
@@ -120,10 +152,10 @@
           "origen": "google_news"
         }
       ],
-      "n_fuentes": 8,
+      "n_fuentes": 7,
       "fecha_mas_reciente": "2026-12-17T10:13:40+00:00",
-      "score": 0.5493,
-      "id": 3
+      "score": 0.5199,
+      "id": 5
     },
     {
       "tipo_evento": "congestion",
@@ -141,8 +173,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-23T07:07:59+00:00",
-      "score": 0.2156,
-      "id": 4
+      "score": 0.1876,
+      "id": 6
     },
     {
       "tipo_evento": "paro",
@@ -163,7 +195,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-11T08:00:00+00:00",
       "score": 0.1733,
-      "id": 5
+      "id": 7
     },
     {
       "tipo_evento": "paro",
@@ -182,7 +214,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-11T08:00:00+00:00",
       "score": 0.1733,
-      "id": 6
+      "id": 8
     },
     {
       "tipo_evento": "paro",
@@ -203,7 +235,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
       "score": 0.1733,
-      "id": 7
+      "id": 9
     },
     {
       "tipo_evento": "paro",
@@ -224,7 +256,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2024-10-01T06:02:36+00:00",
       "score": 0.1733,
-      "id": 8
+      "id": 10
     },
     {
       "tipo_evento": "congestion",
@@ -242,8 +274,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-22T08:00:00+00:00",
-      "score": 0.1544,
-      "id": 9
+      "score": 0.1343,
+      "id": 11
     },
     {
       "tipo_evento": "congestion",
@@ -268,7 +300,7 @@
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
       "score": 0.1099,
-      "id": 10
+      "id": 12
     },
     {
       "tipo_evento": "paro",
@@ -287,7 +319,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T15:33:47+00:00",
       "score": 0.104,
-      "id": 11
+      "id": 13
     },
     {
       "tipo_evento": "paro",
@@ -299,14 +331,52 @@
         {
           "fuente": "laizquierdadiario.cl",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3R2MnpubkVRQWpDdWVtRi13b25iUVQtTmFfZ05hdTFaTFNOOGFJYU1WMGFxeHhxaVMwRTdwbjU1M2VNNm1qc1BYZzFuV1F1ZzZNV3JXV2xQc0hLRXRnZDdzZEVHSUhIZTY1Uk90QTlWTENaMWFlLXZwM1BPSmVWWDl3OG4tVGNRUjRoVVd0bG1HaERrMWoxWURwMnFKUDU4SEtDWHpsMEZGZTN5eU9zUDN5SExCMlYtWHNZanVSUk93d9IBygFBVV95cUxONi02WFJabURFMWd6ZHpnRl9jSXptMzZLR2N1LTNDa0w2QXVMeXhxXzdXQ2JIS29VZ3pBZDRzLVNjdDFjVEoyMUw5X2hxMUJ1c19WU0pJbkwwU1ZQOTZneG9Yb3ZtZEMyQzFwbldoS3lzcWk4b2lMYkgxYUdHWWRqczZjaW1CMzZJTmJidE5LZjN1ZFFLTFBNNEY2bTd6LXBKMUNmaUVfcnBuemRMT2FmaUtUczduZUdHY3FFZl9KcjY0bEpTRENrM09n?oc=5",
-          "fecha": "Thu, 01 Jan 1970 00:00:00 GMT",
+          "fecha": "Fri, 18 Dec 2026 23:44:52 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "1970-01-01T00:00:00+00:00",
+      "fecha_mas_reciente": "2026-12-18T23:44:52+00:00",
       "score": 0.104,
-      "id": 12
+      "id": 14
+    },
+    {
+      "tipo_evento": "bloqueo",
+      "ubicacion": "Bogotá",
+      "severidad": 3,
+      "resumen": "Bloqueo en la calle 26 frente a la Universidad Nacional en Bogotá colapsó la movilidad: Transmilenio suspendió 7 estaciones y hay más de 32.000 usuarios afectados - Infobae",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOajFyWVktN2FfOW9fMThIeV9EUnoyVl9IcTlmQk1GME1zdWNfQUszbjNpdmZWZG16WllGU0R3ZlhEaTc3eExVbEFjb19TdWFJazdmeFlocENBQ2kyQncyVzNJOW92UEhqREZYRzJ4RWJBN3dLaG9HWC1RWkVMYXJMLTB2UjR3ZzlvdUtZX0NOTWYxTm13ZnhUeFFCNDZjYWlKemlGMXJVR0VSYzhISDJoVm9qc29wQUV2NXRPTzdVNnE0Umlnc1NsRzUyV0tGRllvVmdyUE9EQ2t4Zk52Mm1nRENPQ3pacnY2NXExdTE5aTdnVjE5cFdtNlNRVlRYUkpVQXRDLTF30gGgAkFVX3lxTE9Zd2pQMWg4ank5VmR2VFg0LVZDY0xOaVFmMFZnRzRmZUgxSUFUTVl2QUJ0QTY1Unk1QXR0TXFMMGZtQzdtWGlMeTd4R2w1cVF4TTVESGUyb0VqWUNWOGxNcDlqN3MtQWR2UHdtdnVMd3lHcjV5RUFCWnV0R3NhVzdLLUtkLXNSRDlSV2hjaGNrQk1uRHV6dkp1ZF80ZW8wZEJkWnpDbHNDYUc1V25vcmRzQTNIUlpXc0dMNl8tVmt5dkN6cDV6WXBnaFk4RjJFa3NUZXBRb2prWDh6dUE0ZVgySTF0LTZsdS05dExGeW5UcC1sNWlmVmFnZVVFX29IN3p6RS1rLU1WV0prRVFSclhXLVpSRDZHc3MwLUdiVGZoMQ?oc=5",
+          "fecha": "Wed, 07 Oct 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-10-07T07:00:00+00:00",
+      "score": 0.104,
+      "id": 15
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 3,
+      "resumen": "Una huelga general sacude Italia y afecta al transporte en protesta por el coste de la vida y el rearme - Euronews.com",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkE4dDJ0ckp4NnVzM3NqN0s5MzFjaTZRbk9jSlJCaTI4Q0xyR3VoTmd6eURYY1hJSUQ5T2FyeUFmTV9zMjhnYm1XemxkNGpzMWNEM1lzMm9VdDlRNTd1aHNxM21hRlk2SjlUVVpNMXpLemdsTHhzNEQ0QnRyWGNqSDhOelJHbkNWLWM0ekJKQ1laVHFsZ3hOdlZvdHlaWjlqdWh2M3lKalFpLV9USDBCSHo1WjhELWNmR1JjVzk4SHU3bUk?oc=5",
+          "fecha": "Fri, 30 Oct 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
+      "score": 0.104,
+      "id": 16
     },
     {
       "tipo_evento": "congestion",
@@ -325,7 +395,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-26T07:00:00+00:00",
       "score": 0.104,
-      "id": 13
+      "id": 17
     },
     {
       "tipo_evento": "paro",
@@ -344,7 +414,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 14
+      "id": 18
     },
     {
       "tipo_evento": "paro",
@@ -365,7 +435,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 15
+      "id": 19
     },
     {
       "tipo_evento": "paro",
@@ -386,7 +456,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-09T08:00:00+00:00",
       "score": 0.0693,
-      "id": 16
+      "id": 20
     },
     {
       "tipo_evento": "paro",
@@ -405,7 +475,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 17
+      "id": 21
     },
     {
       "tipo_evento": "paro",
@@ -424,7 +494,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
       "score": 0.0693,
-      "id": 18
+      "id": 22
     },
     {
       "tipo_evento": "bloqueo",
@@ -443,7 +513,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 19
+      "id": 23
     },
     {
       "tipo_evento": "paro",
@@ -462,7 +532,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-21T07:00:00+00:00",
       "score": 0.0693,
-      "id": 20
+      "id": 24
     },
     {
       "tipo_evento": "paro",
@@ -484,7 +554,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-12T08:00:00+00:00",
       "score": 0.0693,
-      "id": 21
+      "id": 25
     },
     {
       "tipo_evento": "paro",
@@ -503,7 +573,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 22
+      "id": 26
     },
     {
       "tipo_evento": "paro",
@@ -524,7 +594,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-07T08:00:00+00:00",
       "score": 0.0693,
-      "id": 23
+      "id": 27
     },
     {
       "tipo_evento": "paro",
@@ -543,7 +613,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-31T07:00:00+00:00",
       "score": 0.0693,
-      "id": 24
+      "id": 28
     },
     {
       "tipo_evento": "paro",
@@ -562,7 +632,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-03T07:00:00+00:00",
       "score": 0.0693,
-      "id": 25
+      "id": 29
     },
     {
       "tipo_evento": "bloqueo",
@@ -581,7 +651,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-13T07:00:00+00:00",
       "score": 0.0693,
-      "id": 26
+      "id": 30
     },
     {
       "tipo_evento": "bloqueo",
@@ -600,7 +670,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-09T08:00:00+00:00",
       "score": 0.0693,
-      "id": 27
+      "id": 31
     },
     {
       "tipo_evento": "bloqueo",
@@ -619,7 +689,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 28
+      "id": 32
     },
     {
       "tipo_evento": "bloqueo",
@@ -638,7 +708,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-29T14:02:09+00:00",
       "score": 0.0693,
-      "id": 29
+      "id": 33
     },
     {
       "tipo_evento": "bloqueo",
@@ -659,7 +729,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-13T07:00:00+00:00",
       "score": 0.0693,
-      "id": 30
+      "id": 34
     },
     {
       "tipo_evento": "bloqueo",
@@ -678,7 +748,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T15:08:49+00:00",
       "score": 0.0693,
-      "id": 31
+      "id": 35
     },
     {
       "tipo_evento": "bloqueo",
@@ -699,7 +769,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-01T07:00:00+00:00",
       "score": 0.0693,
-      "id": 32
+      "id": 36
     },
     {
       "tipo_evento": "bloqueo",
@@ -718,7 +788,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-02T07:00:00+00:00",
       "score": 0.0693,
-      "id": 33
+      "id": 37
     },
     {
       "tipo_evento": "bloqueo",
@@ -737,7 +807,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-01T07:00:00+00:00",
       "score": 0.0693,
-      "id": 34
+      "id": 38
     },
     {
       "tipo_evento": "bloqueo",
@@ -756,7 +826,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 35
+      "id": 39
     },
     {
       "tipo_evento": "bloqueo",
@@ -775,7 +845,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-20T08:00:00+00:00",
       "score": 0.0693,
-      "id": 36
+      "id": 40
     },
     {
       "tipo_evento": "paro",
@@ -794,7 +864,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 37
+      "id": 41
     },
     {
       "tipo_evento": "bloqueo",
@@ -813,7 +883,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-26T07:00:00+00:00",
       "score": 0.0693,
-      "id": 38
+      "id": 42
     },
     {
       "tipo_evento": "congestion",
@@ -832,7 +902,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
       "score": 0.0693,
-      "id": 39
+      "id": 43
     },
     {
       "tipo_evento": "congestion",
@@ -851,7 +921,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T18:56:50+00:00",
       "score": 0.0693,
-      "id": 40
+      "id": 44
     },
     {
       "tipo_evento": "congestion",
@@ -870,7 +940,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-16T07:00:00+00:00",
       "score": 0.0693,
-      "id": 41
+      "id": 45
     },
     {
       "tipo_evento": "congestion",
@@ -889,7 +959,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T07:00:00+00:00",
       "score": 0.0693,
-      "id": 42
+      "id": 46
     },
     {
       "tipo_evento": "congestion",
@@ -908,7 +978,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
-      "id": 43
+      "id": 47
     },
     {
       "tipo_evento": "congestion",
@@ -927,7 +997,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
       "score": 0.0693,
-      "id": 44
+      "id": 48
     },
     {
       "tipo_evento": "congestion",
@@ -946,7 +1016,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-19T03:16:53+00:00",
       "score": 0.0693,
-      "id": 45
+      "id": 49
     },
     {
       "tipo_evento": "congestion",
@@ -965,7 +1035,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-28T07:00:00+00:00",
       "score": 0.0693,
-      "id": 46
+      "id": 50
     },
     {
       "tipo_evento": "paro",
@@ -986,7 +1056,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 47
+      "id": 51
     },
     {
       "tipo_evento": "paro",
@@ -1005,7 +1075,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
       "score": 0.0693,
-      "id": 48
+      "id": 52
     },
     {
       "tipo_evento": "paro",
@@ -1026,7 +1096,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
-      "id": 49
+      "id": 53
     },
     {
       "tipo_evento": "paro",
@@ -1045,7 +1115,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-03T08:00:00+00:00",
       "score": 0.0693,
-      "id": 50
+      "id": 54
     },
     {
       "tipo_evento": "paro",
@@ -1064,7 +1134,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-19T07:00:00+00:00",
       "score": 0.0693,
-      "id": 51
+      "id": 55
     },
     {
       "tipo_evento": "paro",
@@ -1083,7 +1153,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-18T07:00:00+00:00",
       "score": 0.0693,
-      "id": 52
+      "id": 56
     },
     {
       "tipo_evento": "paro",
@@ -1102,26 +1172,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 53
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Champion Iron Gets Second Strike on Pay Report as Shareholders Back Board - TradingView",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0MxSFl2ZHFVZTRsOVZWb1RUbzFYMnhKWnRHelZ5cUJaV0QzUzBnUEZ2d3R2VF9Bc1k2X0xNV3FWRkFsZi10eFR6ZG9IY1NSTTJieU5ZVWVsckZtYjFONmR6UFdmQWlPTEpoNURiQWhhOVJYWHZLMGluSkJfT3V5SkFUNW90aHllVXdtYXhLMXFIM0E1Y3MxVXBoYVUxVEZxZXhKSC1HQkp1Nk1MVlN2eUFCQWgzREFRZm14dW1GZnFfVHdrZUNMTURMS3M5UQ?oc=5",
-          "fecha": "Thu, 27 Aug 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 54
+      "id": 57
     },
     {
       "tipo_evento": "paro",
@@ -1140,26 +1191,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 55
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Counter Strike VR este fin de semana para Meta Quest y PICO - Real o Virtual",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Real o Virtual",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWU1zOGw4bjFsX3JlbGxCV2ZCdTFacmJuMExYb3J0Z2s5WkJ1d0xVZ0tIQW1XNUpVb1MyUWgwQ0VTTjJGLXQ0bWlLUzl0X19ib3UteGJudzRHYVFZN2hrX0JKMi04V0Rkc1o4eC1Oa1M0NFZJeTR1RHQzNnl2M1Z4N2VlYXFnVnlkeUJfMm8tQnBuZG1ZRVRZcA?oc=5",
-          "fecha": "Fri, 09 Jan 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-01-09T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 56
+      "id": 58
     },
     {
       "tipo_evento": "congestion",
@@ -1182,7 +1214,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-10T08:00:00+00:00",
       "score": 0.0693,
-      "id": 57
+      "id": 59
     },
     {
       "tipo_evento": "congestion",
@@ -1201,7 +1233,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-20T07:00:00+00:00",
       "score": 0.0693,
-      "id": 58
+      "id": 60
     },
     {
       "tipo_evento": "congestion",
@@ -1220,7 +1252,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 59
+      "id": 61
     },
     {
       "tipo_evento": "congestion",
@@ -1239,7 +1271,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 60
+      "id": 62
     },
     {
       "tipo_evento": "congestion",
@@ -1258,7 +1290,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 61
+      "id": 63
     },
     {
       "tipo_evento": "congestion",
@@ -1277,7 +1309,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
       "score": 0.0693,
-      "id": 62
+      "id": 64
     },
     {
       "tipo_evento": "congestion",
@@ -1296,7 +1328,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-05T07:00:00+00:00",
       "score": 0.0693,
-      "id": 63
+      "id": 65
     },
     {
       "tipo_evento": "congestion",
@@ -1315,7 +1347,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-26T07:00:00+00:00",
       "score": 0.0693,
-      "id": 64
+      "id": 66
     },
     {
       "tipo_evento": "congestion",
@@ -1334,26 +1366,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-10T07:00:00+00:00",
       "score": 0.0693,
-      "id": 65
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Congestión en puertos asiáticos y regreso al Mar Rojo 2026: Guía de reservas - GetTransport.com",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "GetTransport.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdWlRclNXZEhPMFQwMHdhbFZfRURmODVBOWVRVThaNUlGUTlRX29lTjdlN1plaXNNM195OEhXWmRQb2dveUVaa3R6WDVzVkFNQ095eU1Yc2pYdXhNN1J3U2RoRUxqMkVMdE0xSmt3NVVSLS1OWGNzcDFrT1pGb3RhNjJjYmtWbjlaMldvTFJfcVpnQ1dHdkx3TQ?oc=5",
-          "fecha": "Thu, 27 Aug 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 66
+      "id": 67
     }
   ]
 }
