@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:47:51.376874+00:00",
+  "generated_at": "2026-12-29T23:18:57.587278+00:00",
   "sources": {
     "google_news": 120,
     "bluesky": 0,
@@ -12,6 +12,25 @@
     "bluesky['port strike']: HTTPError: HTTP Error 403: Forbidden"
   ],
   "events": [
+    {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 3,
+      "resumen": "Unas 50 embarcaciones paraguayas están demoradas por el cierre del Puente Gral. Belgrano - Última Hora",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Última Hora",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalgxX3RsTUs3akhwRzlySmdnRF9va05wTHUyZWYzN2pndndHdUt4bjVlRTBtLW9tZ2pRczdkeWh6a1hRSFpCZTBmbG00SHI3T0plNjFWUjJYQUNaakRRZ28tQk1MOWtBWG1faUJZSC1PTjdaakowdVVteDU4d3V6TzI5UXU0Uk8tYmxIejctN3ctWFZWR21namJmOTdDOFhKZEhFbXQzYlR3dm44c1BZRXRRVjfSAcIBQVVfeXFMTV9DbHZ0VzdJRTZrSXVQZmhXeXNsODNBYzkwWlZURGtNNHF0a21RR0pRd3F4cmxMWFlibXU4bXhvZ2hsOTJDZVlDUWhxc0FpVEN0dW1kd2l5SkJ2S3JrQ1NESUI4ZDY0aTBHLWZWUFdYdklxSEhjT2owcGstZTVPa3E1aEpYSjVkZEo0aTdabW5CQVVCN2tsWlhIZEphQlZFVXlxR19qME5YUzJlbGhpNllOS0oyNk9VSE92RGVsOXpvdUE?oc=5",
+          "fecha": "Tue, 29 Dec 2026 17:42:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-29T17:42:00+00:00",
+      "score": 1.9175,
+      "id": 1
+    },
     {
       "tipo_evento": "paro",
       "ubicacion": "",
@@ -30,8 +49,27 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-27T18:00:04+00:00",
-      "score": 1.8149,
-      "id": 1
+      "score": 1.6048,
+      "id": 2
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "El transporte interurbano de viajeros de la provincia de León inicia mañana su novena jornada de huelga - Diario de Transporte",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Diario de Transporte",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTEtZLTU5Qzd1ZzlqTzdqYnZzZ0o5c2JDckJWdWVVSnRuWENOek5aeWgtZTZlYkdxSmlVTXJ6WmRRYzZhS0Z6Z1ZVVjVmTEthb0VWT0hjdGtlc1BqNjdGd0tmSzliZ3g1QXZsN242Ml9oYW9UQmFRMTBSY1Q5WmEwaEJ5WW5tVkVjeURhOG5FS0hIdEhtR0JRS1ZCNm5YZVVsdWxBSVB5bWY4VnNBLUctMnVHLV9qTUdmUFMzQ1ZFSzZXODVoWnRvX2VRcnNoSHlIbWI2MmcxR19PVXBkR1d4Y0U0QUgwSHhzT2ZhMENRbGo?oc=5",
+          "fecha": "Tue, 29 Dec 2026 18:56:06 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-29T18:56:06+00:00",
+      "score": 1.3013,
+      "id": 3
     },
     {
       "tipo_evento": "paro",
@@ -49,8 +87,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-28T13:04:46+00:00",
-      "score": 0.9562,
-      "id": 2
+      "score": 0.8456,
+      "id": 4
     },
     {
       "tipo_evento": "paro",
@@ -68,8 +106,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-28T10:15:37+00:00",
-      "score": 0.9181,
-      "id": 3
+      "score": 0.8118,
+      "id": 5
     },
     {
       "tipo_evento": "paro",
@@ -120,7 +158,7 @@
       "n_fuentes": 6,
       "fecha_mas_reciente": "2026-12-16T08:00:00+00:00",
       "score": 0.4865,
-      "id": 4
+      "id": 6
     },
     {
       "tipo_evento": "congestion",
@@ -146,29 +184,8 @@
       ],
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-12-25T01:00:43+00:00",
-      "score": 0.4502,
-      "id": 5
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 5,
-      "resumen": "CCOO confirma la huelga de transportistas del 23 y 24, con el objetivo de avanzar hacia una huelga indefinida - Europa Press",
-      "actores": [
-        "transportistas"
-      ],
-      "fuentes": [
-        {
-          "fuente": "Europa Press",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSl9PVGhtWFVBdEE4OXM0TUNOVUM5ZlctMkNRaXdhYW5YaUdSMEFhUHF2czBlMnI0ai1ObUtUdUVuTnlCU0U5TGVvaTYwREZsZnJCMEFPVEl1MnJEQTRMQkdXUktqNUg5VFlHZzMxdkdUNEFJcGszU3R1b25Pb1NLaENEUGVmamw3cTF1OHNVWVdQUW8wekk0Z2QwVXBkZS1qWmpIZVJOV3Y5ZE5KZi03TW5MWUxnOXRpbmxCVi1ranRINWZOQzA4YlJ5V2lhTzJtRXBvSFFhclpjckNJWUFib0VtLWtvbG9yREVRa21VQQ?oc=5",
-          "fecha": "Fri, 11 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-11T08:00:00+00:00",
-      "score": 0.1733,
-      "id": 6
+      "score": 0.398,
+      "id": 7
     },
     {
       "tipo_evento": "paro",
@@ -187,7 +204,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-11T08:00:00+00:00",
       "score": 0.1733,
-      "id": 7
+      "id": 8
     },
     {
       "tipo_evento": "paro",
@@ -208,7 +225,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2024-10-01T06:02:36+00:00",
       "score": 0.1733,
-      "id": 8
+      "id": 9
     },
     {
       "tipo_evento": "congestion",
@@ -226,26 +243,7 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-23T07:07:59+00:00",
-      "score": 0.1551,
-      "id": 9
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "La demanda y la congestión mantienen los fletes marítimos en niveles elevados - Cadena de Suministro",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Cadena de Suministro",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVhXWGZiSFNTd24zZG5xRmZSNUk4Mk54dEVaXzNMb19YUVJNTTFfa1pEcHVVUkRRZ01iMDJwNWhEWkdOU3pkeVl3UzhlWEYySlBIekJZNzZ2UmtYZTFlMktzUkFlaWFjU1BuZl9uTHkwWmhtNmdBOEpUT2Uta3J0VEloZWlCUUlMYU83b0lMdGZXOF96VXVjaWd1OEd0cUIzcXY2R29yUzdMTld6eHp1MmE3V2doeWZzX1JkMWVQMDlqZG13S19zc0gxNFBtNi1PN2ZGb1JyZ1VEQVF5R25pd0Vn?oc=5",
-          "fecha": "Tue, 22 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-22T08:00:00+00:00",
-      "score": 0.1111,
+      "score": 0.1372,
       "id": 10
     },
     {
@@ -277,6 +275,31 @@
       "id": 11
     },
     {
+      "tipo_evento": "congestion",
+      "ubicacion": "Buenaventura",
+      "severidad": 2,
+      "resumen": "Congestión portuaria en Buenaventura: buscan evacuar 110.000 contenedores vacíos - Blu Radio",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Blu Radio",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnFQdkZmSXNRNm01QWdHVjU1bkc4OE5ZMlNCR2RPNFFyZkhqTXBLTHhMaDNHOWhudnpEc3c4dURqRGZDWUJQZnRVb0F2Sk85V3REb19CWHpuUkhYQlpsbk1KMWZiV2Q3YkpaZDhhM2JUOFVJZkpWTGp1bThObUZyVGoyQk9faHJMYnhIb2xpeUVFRUFRVHpNTENPSVJnS1dtN2RMUkt4V3dkbmdsX2FveGVMTjUtNVBYU2o3MFJOandlSy1Eb2fSAdMBQVVfeXFMUHJwQnl1TDBLX3N5X1Z2NHQtRnQwRXNjVUVVNHo3c1Zpc1Y5X0JCV2J6VWJrSDdTaGR2OTRnanh0ZktQLWdYM3hOYmZwOFNyX2hJQWo5anhwdVRObmtqcUJveHZiTHA5S0lOTzlDWWgxWFZhMG9xWDc3a0dpQmZxTXFqUTJaQkZFeDgwR0VoT0pFdmFjelJqQnMxczd5LUdrYlhBcHMzdUQ2QnEtYXZqMS1RLUQ2T014NWI1T0hOb09zRV9yNlZwMlFCcUpIMW1tRE1xYw?oc=5",
+          "fecha": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "origen": "google_news"
+        },
+        {
+          "fuente": "http://rm-forwarding.com/",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONjRvUHNPVzVqMEhyOFFqOE83TEZZRC1PRE0ycU5YWEhnUG1iWDRrR0ctMllsSk1DaGxGbjFMb01CWmRuR1RtMEljLTFDMnltNTNfeTEzYnRrem9uRzNUc09VSWJUYnBkZ2RKcm80dThPYnpramtpQ2R5QkgxOVNKVUxYYTVIck9jdndsVl9UR1VyQzk0cGJRTnJmTQ?oc=5",
+          "fecha": "Thu, 27 Aug 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 2,
+      "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
+      "score": 0.1099,
+      "id": 12
+    },
+    {
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 3,
@@ -293,7 +316,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T15:33:47+00:00",
       "score": 0.104,
-      "id": 12
+      "id": 13
     },
     {
       "tipo_evento": "paro",
@@ -312,7 +335,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-18T23:44:52+00:00",
       "score": 0.104,
-      "id": 13
+      "id": 14
     },
     {
       "tipo_evento": "bloqueo",
@@ -331,7 +354,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-07T07:00:00+00:00",
       "score": 0.104,
-      "id": 14
+      "id": 15
     },
     {
       "tipo_evento": "paro",
@@ -350,7 +373,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
       "score": 0.104,
-      "id": 15
+      "id": 16
     },
     {
       "tipo_evento": "congestion",
@@ -369,7 +392,26 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-26T07:00:00+00:00",
       "score": 0.104,
-      "id": 16
+      "id": 17
+    },
+    {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "La demanda y la congestión mantienen los fletes marítimos en niveles elevados - Cadena de Suministro",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Cadena de Suministro",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVhXWGZiSFNTd24zZG5xRmZSNUk4Mk54dEVaXzNMb19YUVJNTTFfa1pEcHVVUkRRZ01iMDJwNWhEWkdOU3pkeVl3UzhlWEYySlBIekJZNzZ2UmtYZTFlMktzUkFlaWFjU1BuZl9uTHkwWmhtNmdBOEpUT2Uta3J0VEloZWlCUUlMYU83b0lMdGZXOF96VXVjaWd1OEd0cUIzcXY2R29yUzdMTld6eHp1MmE3V2doeWZzX1JkMWVQMDlqZG13S19zc0gxNFBtNi1PN2ZGb1JyZ1VEQVF5R25pd0Vn?oc=5",
+          "fecha": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-22T08:00:00+00:00",
+      "score": 0.0982,
+      "id": 18
     },
     {
       "tipo_evento": "paro",
@@ -388,7 +430,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 17
+      "id": 19
     },
     {
       "tipo_evento": "paro",
@@ -409,7 +451,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 18
+      "id": 20
     },
     {
       "tipo_evento": "paro",
@@ -430,7 +472,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-09T08:00:00+00:00",
       "score": 0.0693,
-      "id": 19
+      "id": 21
     },
     {
       "tipo_evento": "paro",
@@ -449,26 +491,26 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 20
+      "id": 22
     },
     {
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "Vigo: Policía Portuaria salva vida de estibador que sufrió paro cardíaco en Terminal de Guixar - PortalPortuario",
+      "resumen": "Camport expresa preocupación por efectos del paro camionero en cadena logística de carga - PortalPortuario",
       "actores": [],
       "fuentes": [
         {
           "fuente": "PortalPortuario",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOU5zUUV5aUdOMEtCTVl5Z2FydF8xVGlMczRRdUFtQ0VJQzM0anJkTEFFQkFmenZJTVE1aGRVb3FMMEd3MUZneldVdTRuNjhIQXlMMWM4R1FpaG85VnhGN0V3N3dXMUFxRU9FSVQ3R3Z5b2wyR0pqY1JMcVRob21UTENUcmZHOS1RRHlNRGF5RmJuUnFzTHRQcHJ4UkZkQmsyeDhZTlRUTGptVlBQMTlmREVhUElVQUFhVDdFTWpXT0U3UQ?oc=5",
-          "fecha": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQkwxRHNiRk94cjg5MkRfSXNVcDJWdHBIN0doem84dVNYT0hzUUM0YzRkSldhVlVXeDlFNDNnRDV5elNrZl9qc2Z4b2VodHVjLUFhNVloaXpEMU5UUlB1RGRNX2pFZTFqeExsYmx4UEVWX2Q5ZzV4d3ZaLU1hajlFY0RUNjQwTXptdHJOb2xkVkxubllyTUtrWnpOQlYtdDRRZTdBOUdYX2UxY2N1cF9POFJiM0tra2M?oc=5",
+          "fecha": "Wed, 11 Nov 2026 08:00:00 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
+      "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
       "score": 0.0693,
-      "id": 21
+      "id": 23
     },
     {
       "tipo_evento": "bloqueo",
@@ -487,7 +529,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 22
+      "id": 24
     },
     {
       "tipo_evento": "paro",
@@ -506,7 +548,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-21T07:00:00+00:00",
       "score": 0.0693,
-      "id": 23
+      "id": 25
     },
     {
       "tipo_evento": "paro",
@@ -525,7 +567,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 24
+      "id": 26
     },
     {
       "tipo_evento": "paro",
@@ -546,7 +588,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-07T08:00:00+00:00",
       "score": 0.0693,
-      "id": 25
+      "id": 27
     },
     {
       "tipo_evento": "paro",
@@ -565,7 +607,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-31T07:00:00+00:00",
       "score": 0.0693,
-      "id": 26
+      "id": 28
     },
     {
       "tipo_evento": "bloqueo",
@@ -584,7 +626,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-18T08:00:00+00:00",
       "score": 0.0693,
-      "id": 27
+      "id": 29
     },
     {
       "tipo_evento": "bloqueo",
@@ -603,7 +645,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-13T07:00:00+00:00",
       "score": 0.0693,
-      "id": 28
+      "id": 30
     },
     {
       "tipo_evento": "bloqueo",
@@ -622,7 +664,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-09T08:00:00+00:00",
       "score": 0.0693,
-      "id": 29
+      "id": 31
     },
     {
       "tipo_evento": "bloqueo",
@@ -641,7 +683,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-29T14:02:09+00:00",
       "score": 0.0693,
-      "id": 30
+      "id": 32
     },
     {
       "tipo_evento": "bloqueo",
@@ -662,7 +704,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-13T07:00:00+00:00",
       "score": 0.0693,
-      "id": 31
+      "id": 33
     },
     {
       "tipo_evento": "bloqueo",
@@ -681,7 +723,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T15:08:49+00:00",
       "score": 0.0693,
-      "id": 32
+      "id": 34
     },
     {
       "tipo_evento": "bloqueo",
@@ -702,7 +744,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-01T07:00:00+00:00",
       "score": 0.0693,
-      "id": 33
+      "id": 35
     },
     {
       "tipo_evento": "bloqueo",
@@ -721,7 +763,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-02T07:00:00+00:00",
       "score": 0.0693,
-      "id": 34
+      "id": 36
     },
     {
       "tipo_evento": "bloqueo",
@@ -740,7 +782,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-01T07:00:00+00:00",
       "score": 0.0693,
-      "id": 35
+      "id": 37
     },
     {
       "tipo_evento": "bloqueo",
@@ -759,7 +801,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 36
+      "id": 38
     },
     {
       "tipo_evento": "bloqueo",
@@ -778,7 +820,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 37
+      "id": 39
     },
     {
       "tipo_evento": "paro",
@@ -797,7 +839,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 38
+      "id": 40
     },
     {
       "tipo_evento": "bloqueo",
@@ -816,26 +858,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-20T08:00:00+00:00",
       "score": 0.0693,
-      "id": 39
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "Buenaventura",
-      "severidad": 2,
-      "resumen": "Congestión portuaria en Buenaventura: buscan evacuar 110.000 contenedores vacíos - Blu Radio",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Blu Radio",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnFQdkZmSXNRNm01QWdHVjU1bkc4OE5ZMlNCR2RPNFFyZkhqTXBLTHhMaDNHOWhudnpEc3c4dURqRGZDWUJQZnRVb0F2Sk85V3REb19CWHpuUkhYQlpsbk1KMWZiV2Q3YkpaZDhhM2JUOFVJZkpWTGp1bThObUZyVGoyQk9faHJMYnhIb2xpeUVFRUFRVHpNTENPSVJnS1dtN2RMUkt4V3dkbmdsX2FveGVMTjUtNVBYU2o3MFJOandlSy1Eb2fSAdMBQVVfeXFMUHJwQnl1TDBLX3N5X1Z2NHQtRnQwRXNjVUVVNHo3c1Zpc1Y5X0JCV2J6VWJrSDdTaGR2OTRnanh0ZktQLWdYM3hOYmZwOFNyX2hJQWo5anhwdVRObmtqcUJveHZiTHA5S0lOTzlDWWgxWFZhMG9xWDc3a0dpQmZxTXFqUTJaQkZFeDgwR0VoT0pFdmFjelJqQnMxczd5LUdrYlhBcHMzdUQ2QnEtYXZqMS1RLUQ2T014NWI1T0hOb09zRV9yNlZwMlFCcUpIMW1tRE1xYw?oc=5",
-          "fecha": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 40
+      "id": 41
     },
     {
       "tipo_evento": "congestion",
@@ -853,25 +876,6 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T18:56:50+00:00",
-      "score": 0.0693,
-      "id": 41
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Fiabilidad de itinerarios y congestión portuaria. Lecciones a rescatar - rm-forwarding.com",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "rm-forwarding.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcU9oYzRrbmk4cGdkbHZXZEcxWDJLcXlnM3dfdG1HOHRIS2p1NVFySzFqNGdZS3Z4OVlZUjlGUVpoR19Jc2V3UzRaQ3NvQ0VORW5qMWgxSk9Yc2JOZEl3ZTBHaWxvanowclhrME1jYzNwdHJTYmF3Y19ibTRuRHRUMEFvd0I4cWlfcGZvRzRQZ09yeWJfa0RaRW9BZXdKbEdNUGR6NnI2UVBuZw?oc=5",
-          "fecha": "Fri, 16 Oct 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-10-16T07:00:00+00:00",
       "score": 0.0693,
       "id": 42
     },
@@ -898,25 +902,6 @@
       "tipo_evento": "congestion",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "¿3,6 millones de TEU atrapados? la congestión portuaria neutraliza el regreso a Suez - MasContainer",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "MasContainer",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzdHMkdoaG1GWDlUOGJSeGRfeUhUMTRzb1gzOE9RYml2eHFnU0JjWl9MNVlhY1JVTUl4U2s1Vlgyc0tlTmtMWVRLWURvLVMyLXhJR2lERjNNTkgxa1VDUzEyZURHYklvMEl1OTZVaU93em9tZi1WNkN4UlRuS21JSDVSd2xOZjdMYjRQUkh2T1pHNDdJeWZvbWpKdDhaTTdEMmhUbHhFZW9Xbk0?oc=5",
-          "fecha": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 44
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
       "resumen": "La congestión portuaria tensiona el mercado del contenedor - El Canal Marítimo y Logístico",
       "actores": [],
       "fuentes": [
@@ -930,26 +915,26 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
       "score": 0.0693,
-      "id": 45
+      "id": 44
     },
     {
       "tipo_evento": "congestion",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "Congestión en puertos asiáticos altera los itinerarios de portacontenedores a nivel global - Mundo Marítimo",
+      "resumen": "¿3,6 millones de TEU atrapados? la congestión portuaria neutraliza el regreso a Suez - MasContainer",
       "actores": [],
       "fuentes": [
         {
-          "fuente": "Mundo Marítimo",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY05qZHRpcmFlcE5ObF9vS1k0bWNKU1p6N0tBSll3Z1RHQUhfMDZ5SGhmal85VGN4dDhWWXN0VGZ5Z0tWR3BMN2k4SVJkcElodmI3NXdTRFlQSkN1ZGhpTm5zemsxRjVnOFhWeEhCVTJ6a3NaY2kyejRKUE9ZdzJycUNnbnRnM1VJWUtIXzdwR3EybFpTdTREUlZLT01UMlA5b2g2dE9uZHpIWFlMZUhJeERKVm1MZXdDY043M2doeDdJSmgxZlA4?oc=5",
-          "fecha": "Mon, 19 Oct 2026 03:16:53 GMT",
+          "fuente": "MasContainer",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzdHMkdoaG1GWDlUOGJSeGRfeUhUMTRzb1gzOE9RYml2eHFnU0JjWl9MNVlhY1JVTUl4U2s1Vlgyc0tlTmtMWVRLWURvLVMyLXhJR2lERjNNTkgxa1VDUzEyZURHYklvMEl1OTZVaU93em9tZi1WNkN4UlRuS21JSDVSd2xOZjdMYjRQUkh2T1pHNDdJeWZvbWpKdDhaTTdEMmhUbHhFZW9Xbk0?oc=5",
+          "fecha": "Mon, 23 Nov 2026 08:00:00 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-10-19T03:16:53+00:00",
+      "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
-      "id": 46
+      "id": 45
     },
     {
       "tipo_evento": "congestion",
@@ -968,7 +953,45 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-28T07:00:00+00:00",
       "score": 0.0693,
+      "id": 46
+    },
+    {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Congestión en puertos asiáticos altera los itinerarios de portacontenedores a nivel global - Mundo Marítimo",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "Mundo Marítimo",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY05qZHRpcmFlcE5ObF9vS1k0bWNKU1p6N0tBSll3Z1RHQUhfMDZ5SGhmal85VGN4dDhWWXN0VGZ5Z0tWR3BMN2k4SVJkcElodmI3NXdTRFlQSkN1ZGhpTm5zemsxRjVnOFhWeEhCVTJ6a3NaY2kyejRKUE9ZdzJycUNnbnRnM1VJWUtIXzdwR3EybFpTdTREUlZLT01UMlA5b2g2dE9uZHpIWFlMZUhJeERKVm1MZXdDY043M2doeDdJSmgxZlA4?oc=5",
+          "fecha": "Mon, 19 Oct 2026 03:16:53 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-10-19T03:16:53+00:00",
+      "score": 0.0693,
       "id": 47
+    },
+    {
+      "tipo_evento": "congestion",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "Fiabilidad de itinerarios y congestión portuaria. Lecciones a rescatar - rm-forwarding.com",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "rm-forwarding.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcU9oYzRrbmk4cGdkbHZXZEcxWDJLcXlnM3dfdG1HOHRIS2p1NVFySzFqNGdZS3Z4OVlZUjlGUVpoR19Jc2V3UzRaQ3NvQ0VORW5qMWgxSk9Yc2JOZEl3ZTBHaWxvanowclhrME1jYzNwdHJTYmF3Y19ibTRuRHRUMEFvd0I4cWlfcGZvRzRQZ09yeWJfa0RaRW9BZXdKbEdNUGR6NnI2UVBuZw?oc=5",
+          "fecha": "Fri, 16 Oct 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-10-16T07:00:00+00:00",
+      "score": 0.0693,
+      "id": 48
     },
     {
       "tipo_evento": "paro",
@@ -989,7 +1012,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 48
+      "id": 49
     },
     {
       "tipo_evento": "paro",
@@ -1008,7 +1031,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-01T08:00:00+00:00",
       "score": 0.0693,
-      "id": 49
+      "id": 50
     },
     {
       "tipo_evento": "paro",
@@ -1020,35 +1043,35 @@
         {
           "fuente": "Noticias Logística y Transporte",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2pSREEzaXQwaVJIM21LZW04NmR4R0FyZ0Q0UEhlZ1pGTDhNdmVweHA0ajExQ2s3cnl2NnZOYVB4WEs4Mk12Q1NhRnY5ZDZWWHl1NE40b2wzZzc1U3pXZEppUERjU0lTbUlyTndPOFhldjRnUG5nVGpEbTVnd2FOa2dqRXVxdWRmaUxTTmFSV1hsNXZtZHRGc0tLWnhlMDZ6QW5COHZYWkVhZ3FLRDZISjFxUFVIbXFXdHpPU1NIN3d0ZmVnVF9uQnFrcmx3THRJSndSeWlwcWczSWZzSUlBM2FhR016dw?oc=5",
-          "fecha": "Tue, 15 Dec 2026 13:10:59 GMT",
+          "fecha": "Tue, 15 Dec 2026 08:00:00 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-15T13:10:59+00:00",
+      "fecha_mas_reciente": "2026-12-15T08:00:00+00:00",
       "score": 0.0693,
-      "id": 50
+      "id": 51
     },
     {
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 2,
-      "resumen": "El paro del transporte en Bolivia cumple tres días sin acuerdo y el Gobierno modifica la fórmula del precio del diésel - Infobae",
+      "resumen": "Camioneros en Italia acatan huelga de 24 horas por mejoras salariales y seguridad - teleSUR",
       "actores": [
-        "gobierno"
+        "camioneros"
       ],
       "fuentes": [
         {
-          "fuente": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYjJmODZ0R2VSdHNZZ3NkRWEtME9uMjJHeUdmc0hVRU5XTk5FMWZId0cxOURSY09ISE9jRWlMR0pQUTl2WTE0OVh3NjBRQUhUaU42YkQwWlVfQ240NXhfZVBIRlR0SEJ4Uy14VXcyeVdEMkt1aVYwdGR5YTJ2MllrN1hFNWhnRlI3ZTI1eW4xMTAzUzZRWkw2Qm9JcDBqa3BUWlFncUE4N2tRNy1HdkVQOWpUc2pmN3h4bk1DQXFUekpIa3lZdEVlb3JOdTJtSEJWME95QThDT1dHajd5aWJJZmdsTU51NE91Y0hpTVpoYk5BZnV0bkNGdVc0bjBOV2t3cVNiNlRPanHSAaMCQVVfeXFMTmZqaTZiam5lZm5ZSDI1ZXVNUW9JdDdaQ1YzOTBjQjlTMVcyY0dDSmF0bjc0SHFfOHh0eHhVSThtZTdYRXpXaE1IblRLTDFfcDZPQzk4SHVmeUJWblRSQlk1MXZ4XzNYUHJpSC00djI5N0hkSWEzN19LUWNWNG9XdFRoZUlIVUxFeUlpM1c1OW9XY04xVUt3R0VLMWFSNFFrRUdpQjhQUFZLcXdLY0JiT0dvZGZ5ZlVkWl8zYmo1NG9KQkZzTkM1OFJfUUFOWDJ6ekZ6Unp0SUdUZ3dGS1dMRFRHNzdUTXZSWHpfZXN2MWdlQnh3TUZ6QjNyVi1sVXVFSmllWnFVNEZ5ZXpPTjZDVUt2NEUtWFRiRTZZYS1rTVdhZl9j?oc=5",
-          "fecha": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "fuente": "teleSUR",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qbWN3Z0J5UmZ1MWdqUmwta1Q5OTlKOWNVN2FlbHNoZXowRFBlRzVvNDZDNFJwOTkwSGxkUGNwWnBRSTNaeHgwMVJzaEtEcHRVNFV1MkFTSlRVVnlGaTIyTTZ5Z1dnaU4yb211NDZNd0NTY2ZWWE5VOC1n?oc=5",
+          "fecha": "Mon, 07 Dec 2026 08:00:00 GMT",
           "origen": "google_news"
         }
       ],
       "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-02T08:00:00+00:00",
+      "fecha_mas_reciente": "2026-12-07T08:00:00+00:00",
       "score": 0.0693,
-      "id": 51
+      "id": 52
     },
     {
       "tipo_evento": "paro",
@@ -1069,7 +1092,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-23T08:00:00+00:00",
       "score": 0.0693,
-      "id": 52
+      "id": 53
     },
     {
       "tipo_evento": "paro",
@@ -1088,7 +1111,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-03T08:00:00+00:00",
       "score": 0.0693,
-      "id": 53
+      "id": 54
     },
     {
       "tipo_evento": "paro",
@@ -1107,7 +1130,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-19T07:00:00+00:00",
       "score": 0.0693,
-      "id": 54
+      "id": 55
     },
     {
       "tipo_evento": "paro",
@@ -1126,7 +1149,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-18T07:00:00+00:00",
       "score": 0.0693,
-      "id": 55
+      "id": 56
     },
     {
       "tipo_evento": "paro",
@@ -1145,7 +1168,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 56
+      "id": 57
     },
     {
       "tipo_evento": "paro",
@@ -1164,7 +1187,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 57
+      "id": 58
     },
     {
       "tipo_evento": "congestion",
@@ -1187,7 +1210,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-10T08:00:00+00:00",
       "score": 0.0693,
-      "id": 58
+      "id": 59
     },
     {
       "tipo_evento": "congestion",
@@ -1206,7 +1229,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-20T07:00:00+00:00",
       "score": 0.0693,
-      "id": 59
+      "id": 60
     },
     {
       "tipo_evento": "congestion",
@@ -1225,7 +1248,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 60
+      "id": 61
     },
     {
       "tipo_evento": "congestion",
@@ -1244,7 +1267,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 61
+      "id": 62
     },
     {
       "tipo_evento": "congestion",
@@ -1263,7 +1286,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
       "score": 0.0693,
-      "id": 62
+      "id": 63
     },
     {
       "tipo_evento": "congestion",
@@ -1282,7 +1305,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 63
+      "id": 64
     },
     {
       "tipo_evento": "congestion",
@@ -1301,7 +1324,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
       "score": 0.0693,
-      "id": 64
+      "id": 65
     },
     {
       "tipo_evento": "congestion",
@@ -1320,7 +1343,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-05T07:00:00+00:00",
       "score": 0.0693,
-      "id": 65
+      "id": 66
     },
     {
       "tipo_evento": "congestion",
@@ -1339,7 +1362,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-26T07:00:00+00:00",
       "score": 0.0693,
-      "id": 66
+      "id": 67
     },
     {
       "tipo_evento": "congestion",
@@ -1358,7 +1381,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-10T07:00:00+00:00",
       "score": 0.0693,
-      "id": 67
+      "id": 68
     },
     {
       "tipo_evento": "congestion",
@@ -1377,7 +1400,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
       "score": 0.0693,
-      "id": 68
+      "id": 69
     }
   ]
 }
