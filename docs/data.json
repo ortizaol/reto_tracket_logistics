@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:19:35.795477+00:00",
+  "generated_at": "2027-01-01T06:08:19.223697+00:00",
   "sources": {
     "google_news": 120,
     "bluesky": 0,
@@ -42,7 +42,7 @@
       ],
       "n_fuentes": 3,
       "fecha_mas_reciente": "2026-12-31T22:00:32+00:00",
-      "score": 2.7203,
+      "score": 2.4655,
       "id": 1
     },
     {
@@ -61,27 +61,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-31T17:24:30+00:00",
-      "score": 1.2727,
+      "score": 1.1535,
       "id": 2
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "CCOO anula la huelga de conductores profesionales del 15 de enero - Diario de Transporte",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "Diario de Transporte",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ05ndWpkU1JQbmdKckg0WlM2NTFlX0s2dEEzNTg2TEwxNENLbzBkaThUNUM0MENYWng0V0ZzdXFuZTVzODVydENpOFNVZWJaR2tpQWxvblVPMktBWWdSUHJDd0RxZnZTcmZaMWJkYTFuTXU2alpPSWlJQ1FTb0ZpT2dwZUZQbjhmNjlZVWFIY2JNMU9nZURtWF9sbDA1eFcyY04xdDZOV0xyRHJZcHRCMTRhNEpMX2RiQzZ4Yy1R?oc=5",
-          "fecha": "Thu, 31 Dec 2026 11:04:26 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-31T11:04:26+00:00",
-      "score": 1.1615,
-      "id": 3
     },
     {
       "tipo_evento": "paro",
@@ -99,8 +80,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-30T13:43:19+00:00",
-      "score": 0.8533,
-      "id": 4
+      "score": 0.7734,
+      "id": 3
     },
     {
       "tipo_evento": "congestion",
@@ -118,8 +99,8 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-30T12:58:19+00:00",
-      "score": 0.8441,
-      "id": 5
+      "score": 0.765,
+      "id": 4
     },
     {
       "tipo_evento": "paro",
@@ -127,7 +108,8 @@
       "severidad": 5,
       "resumen": "Los transportistas desconvocan la huelga de Navidad y anuncian un paro indefinido a partir del 15 de enero - Antena 3 Noticias",
       "actores": [
-        "transportistas"
+        "transportistas",
+        "sindicato"
       ],
       "fuentes": [
         {
@@ -165,12 +147,18 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbGcwUWxvNm1wbzlZdERRSDhXSHlVenVCQk92T2xDa3pfNUdTVExNNC1MaENaUDktZkhESEFDYmlNSTRsOFhyd1Q5b2VKcDF0Ul83MHFLTV9jQ2NwQzhsa1RYdDE3M2ROUF9KQjhCX2hTVzkwTW1NZ2tzLUc3bUJvNGFiUVF3MTU2SWp3V0xFWUtOblNrYnoxdGZBNzhVWEVQLWRCNVdRRl9ieUk4ZFUxeDR3?oc=5",
           "fecha": "Wed, 16 Dec 2026 08:00:00 GMT",
           "origen": "google_news"
+        },
+        {
+          "fuente": "Trans.INFO",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVGFoLW1Db251ZUFOZEpMTl9lQzdSSVZTUGdpbUo5cEhZU3M5d0ZpN0J5SWdHYlNYdGtDY19FeFVXdHd2NWJDc0hxUElaM2xGWGR3UWJuSHRzZDBtQkhWMDZMbzNIUHRvMFJ1R3JGdmh0TE9saTMwRFVreTNoMk0wQXRQOTQ1YmpVTHN4eFhjUnBMNlpmQzBpeG1LODc1UmZBQXhEdkt0dXhiekFQNmlLN1p3dm1Lb21McW5BenNnY3hRY3NwM3dVR0JJQTdzZGpPQWxZOWc0VTJkdw?oc=5",
+          "fecha": "Thu, 17 Dec 2026 10:13:40 GMT",
+          "origen": "google_news"
         }
       ],
-      "n_fuentes": 6,
-      "fecha_mas_reciente": "2026-12-16T08:00:00+00:00",
-      "score": 0.4865,
-      "id": 6
+      "n_fuentes": 7,
+      "fecha_mas_reciente": "2026-12-17T10:13:40+00:00",
+      "score": 0.5199,
+      "id": 5
     },
     {
       "tipo_evento": "paro",
@@ -188,7 +176,26 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-28T10:15:37+00:00",
-      "score": 0.4058,
+      "score": 0.3678,
+      "id": 6
+    },
+    {
+      "tipo_evento": "paro",
+      "ubicacion": "",
+      "severidad": 2,
+      "resumen": "US strikes Havana port as Trump warns Cuba of worse to come - TradingView",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHZybW5kbTc2Q0NMWDE4UjVCNEtTdUVHUDZQV3Q1UXBVdjl5M1JBY0Y2ZUdDdGtCLW9UQTNuY2lSbDNlakFqTGdSMWd3aXYxOHliLVppSXVERDMzQ3dlWFFWZFFxcUxfLTJnV3V0ZHpISDhBa2lCdVdWS09iMVhLbHNsdFM4bml5ckxDdkZPQ29qM1g2eGliZmswM2VNY1p0dFFxNXdLVXJaNnJMbHhXRjQ1U29ZUQ?oc=5",
+          "fecha": "Mon, 28 Dec 2026 07:57:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-28T07:57:00+00:00",
+      "score": 0.3558,
       "id": 7
     },
     {
@@ -235,27 +242,6 @@
       "tipo_evento": "paro",
       "ubicacion": "",
       "severidad": 5,
-      "resumen": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida - France 24",
-      "actores": [
-        "transportistas"
-      ],
-      "fuentes": [
-        {
-          "fuente": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRlJYcGQzME9VTm9fRU1Xczc2YzFNalpXTTh4a1loT1pGTTNYcXpOVFVlaXgzclF0LWh6ZkNBeHFyemR5MmpIamlHaFBJQWZOT01yV0tSNmlNeUpJTk90SVJ6UVBiRFJ1T1F4U1VGdzRoUU5WdXVUd0tRWmhGR1F3Q2gwM2FJUWtoTzVyVzdmeXhkT1hIYWNBQllEb3dmcHI2MVQtSVhpV1FWWEFsenlhU042OEtPay1sNXNoUVlkWlZNOEpmTXo1RzVfNUdDdDl4ZFpYUTJpRmlfcnJodVlLekNMdFJtQW5sYkUtUGpPV1c?oc=5",
-          "fecha": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-02T08:00:00+00:00",
-      "score": 0.1733,
-      "id": 10
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 5,
       "resumen": "Trabajadores portuarios en EEUU se declaran en huelga: qué puertos se paralizan y cuál sería el impacto en los consumidores - Univision",
       "actores": [
         "trabajadores portuarios"
@@ -271,7 +257,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2024-10-01T06:02:36+00:00",
       "score": 0.1733,
-      "id": 11
+      "id": 10
     },
     {
       "tipo_evento": "paro",
@@ -299,7 +285,7 @@
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-11-12T08:00:00+00:00",
       "score": 0.1099,
-      "id": 12
+      "id": 11
     },
     {
       "tipo_evento": "congestion",
@@ -324,7 +310,7 @@
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
       "score": 0.1099,
-      "id": 13
+      "id": 12
     },
     {
       "tipo_evento": "congestion",
@@ -349,7 +335,7 @@
       "n_fuentes": 2,
       "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
       "score": 0.1099,
-      "id": 14
+      "id": 13
     },
     {
       "tipo_evento": "paro",
@@ -368,7 +354,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T15:33:47+00:00",
       "score": 0.104,
-      "id": 15
+      "id": 14
     },
     {
       "tipo_evento": "paro",
@@ -387,7 +373,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-18T23:44:52+00:00",
       "score": 0.104,
-      "id": 16
+      "id": 15
     },
     {
       "tipo_evento": "bloqueo",
@@ -406,7 +392,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-07T07:00:00+00:00",
       "score": 0.104,
-      "id": 17
+      "id": 16
     },
     {
       "tipo_evento": "paro",
@@ -425,7 +411,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
       "score": 0.104,
-      "id": 18
+      "id": 17
     },
     {
       "tipo_evento": "paro",
@@ -444,7 +430,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 19
+      "id": 18
     },
     {
       "tipo_evento": "paro",
@@ -465,7 +451,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 20
+      "id": 19
     },
     {
       "tipo_evento": "paro",
@@ -484,7 +470,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 21
+      "id": 20
     },
     {
       "tipo_evento": "paro",
@@ -503,7 +489,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-11T08:00:00+00:00",
       "score": 0.0693,
-      "id": 22
+      "id": 21
     },
     {
       "tipo_evento": "paro",
@@ -522,7 +508,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-21T07:00:00+00:00",
       "score": 0.0693,
-      "id": 23
+      "id": 22
     },
     {
       "tipo_evento": "bloqueo",
@@ -541,7 +527,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 24
+      "id": 23
     },
     {
       "tipo_evento": "paro",
@@ -562,7 +548,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-07T08:00:00+00:00",
       "score": 0.0693,
-      "id": 25
+      "id": 24
     },
     {
       "tipo_evento": "paro",
@@ -581,7 +567,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 26
+      "id": 25
     },
     {
       "tipo_evento": "paro",
@@ -602,7 +588,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-21T07:00:00+00:00",
       "score": 0.0693,
-      "id": 27
+      "id": 26
     },
     {
       "tipo_evento": "paro",
@@ -621,7 +607,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-31T07:00:00+00:00",
       "score": 0.0693,
-      "id": 28
+      "id": 27
     },
     {
       "tipo_evento": "bloqueo",
@@ -640,7 +626,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-13T07:00:00+00:00",
       "score": 0.0693,
-      "id": 29
+      "id": 28
     },
     {
       "tipo_evento": "bloqueo",
@@ -659,7 +645,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-09T08:00:00+00:00",
       "score": 0.0693,
-      "id": 30
+      "id": 29
     },
     {
       "tipo_evento": "bloqueo",
@@ -677,6 +663,25 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-29T14:02:09+00:00",
+      "score": 0.0693,
+      "id": 30
+    },
+    {
+      "tipo_evento": "bloqueo",
+      "ubicacion": "Colombia",
+      "severidad": 2,
+      "resumen": "Bloqueo y quema de vehículos en la vía Panamericana de Colombia: De La Espriella despliega la Fuerza Pública - moncloa.com",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "moncloa.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYXdnY1Z2S0Z4aDBtTmFZTng4NUptTjlfNnN6XzN1dzFQaDFDZWV0ekRhdjNUMVlpVi1HbDNnaEF3cC1EYzlqbEJPV3JsVnNlU3M1MzM3cGZZcGM0NldhZWJSX052UFBDSWxkWDJZMDFiT2FMQjRxTDNwbFFka3IzaWRmSQ?oc=5",
+          "fecha": "Sat, 19 Dec 2026 18:43:34 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-12-19T18:43:34+00:00",
       "score": 0.0693,
       "id": 31
     },
@@ -741,6 +746,25 @@
     },
     {
       "tipo_evento": "bloqueo",
+      "ubicacion": "Buenaventura",
+      "severidad": 2,
+      "resumen": "No es un bloqueo en la vía Cali-Buenaventura, es un video antiguo - EFE Verifica",
+      "actores": [],
+      "fuentes": [
+        {
+          "fuente": "EFE Verifica",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzN3BWajFqMVZTVm5XSVJBSWxVZkY1UGlMZlY2MTBULUF0b0picnZIQTM5S2ZvQnlMNlZud1JzNlNGdVpBUEhjN3Z6TlZiWTAxQmVjeE5YWnVqczVlZXA5QzhGUjBYSVYxNE5DOXhaY2hFM2Z2Rnd3d3VReWU?oc=5",
+          "fecha": "Fri, 04 Sep 2026 07:00:00 GMT",
+          "origen": "google_news"
+        }
+      ],
+      "n_fuentes": 1,
+      "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
+      "score": 0.0693,
+      "id": 35
+    },
+    {
+      "tipo_evento": "bloqueo",
       "ubicacion": "",
       "severidad": 2,
       "resumen": "Bloqueos ya cuestan $12,9 billones: Colfecar, Fenavi, Fenalcarbón y Analdex piden al Gobierno vías despejadas - Portafolio.co",
@@ -757,25 +781,6 @@
       ],
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-01T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 35
-    },
-    {
-      "tipo_evento": "bloqueo",
-      "ubicacion": "Buenaventura",
-      "severidad": 2,
-      "resumen": "No es un bloqueo en la vía Cali-Buenaventura, es un video antiguo - EFE Verifica",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "EFE Verifica",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzN3BWajFqMVZTVm5XSVJBSWxVZkY1UGlMZlY2MTBULUF0b0picnZIQTM5S2ZvQnlMNlZud1JzNlNGdVpBUEhjN3Z6TlZiWTAxQmVjeE5YWnVqczVlZXA5QzhGUjBYSVYxNE5DOXhaY2hFM2Z2Rnd3d3VReWU?oc=5",
-          "fecha": "Fri, 04 Sep 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
       "id": 36
     },
@@ -800,25 +805,6 @@
     },
     {
       "tipo_evento": "bloqueo",
-      "ubicacion": "Colombia",
-      "severidad": 2,
-      "resumen": "Bloqueos en vías de Colombia causan pérdidas por $12,9 billones al transporte - ABC Economía",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "ABC Economía",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFB6TGk2dy01Wjk2eW1xNkswUlRieC1oOVdjSDdoOThBbGdOVDJOUUZVV1dFNG1kQ3lJbTdHSDNlclRVUnJmbE5oTjFPQURXanlPaUg1MVNYMVduTG5FUW4zTUdoRURNNlY4cG9feEpRTWtVeS1QRjhtR2NfYUJQXzRZVEFkS0JjUTlV?oc=5",
-          "fecha": "Fri, 02 Oct 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-10-02T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 38
-    },
-    {
-      "tipo_evento": "bloqueo",
       "ubicacion": "",
       "severidad": 2,
       "resumen": "Vuelve el bloqueo a la vía Panamericana, en el Cauca: atacan con artefactos incendiarios un campamento de un concesionario vial en Cajibío - El Tiempo",
@@ -834,7 +820,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-20T08:00:00+00:00",
       "score": 0.0693,
-      "id": 39
+      "id": 38
     },
     {
       "tipo_evento": "paro",
@@ -853,7 +839,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 40
+      "id": 39
     },
     {
       "tipo_evento": "bloqueo",
@@ -872,7 +858,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-26T07:00:00+00:00",
       "score": 0.0693,
-      "id": 41
+      "id": 40
     },
     {
       "tipo_evento": "congestion",
@@ -891,7 +877,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-23T07:07:59+00:00",
       "score": 0.0693,
-      "id": 42
+      "id": 41
     },
     {
       "tipo_evento": "congestion",
@@ -910,26 +896,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T18:56:50+00:00",
       "score": 0.0693,
-      "id": 43
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "La demanda y la congestión mantienen los fletes marítimos en niveles elevados - cadenadesuministro.es",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "cadenadesuministro.es",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVhXWGZiSFNTd24zZG5xRmZSNUk4Mk54dEVaXzNMb19YUVJNTTFfa1pEcHVVUkRRZ01iMDJwNWhEWkdOU3pkeVl3UzhlWEYySlBIekJZNzZ2UmtYZTFlMktzUkFlaWFjU1BuZl9uTHkwWmhtNmdBOEpUT2Uta3J0VEloZWlCUUlMYU83b0lMdGZXOF96VXVjaWd1OEd0cUIzcXY2R29yUzdMTld6eHp1MmE3V2doeWZzX1JkMWVQMDlqZG13S19zc0gxNFBtNi1PN2ZGb1JyZ1VEQVF5R25pd0Vn?oc=5",
-          "fecha": "Tue, 22 Dec 2026 08:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-12-22T08:00:00+00:00",
-      "score": 0.0693,
-      "id": 44
+      "id": 42
     },
     {
       "tipo_evento": "congestion",
@@ -948,7 +915,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-22T07:00:00+00:00",
       "score": 0.0693,
-      "id": 45
+      "id": 43
     },
     {
       "tipo_evento": "congestion",
@@ -967,7 +934,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
       "score": 0.0693,
-      "id": 46
+      "id": 44
     },
     {
       "tipo_evento": "congestion",
@@ -986,26 +953,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-19T03:16:53+00:00",
       "score": 0.0693,
-      "id": 47
-    },
-    {
-      "tipo_evento": "congestion",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Congestión portuaria en China y cancelación masiva de viajes enmarcan un octubre complejo para el comercio global - https://logistica360chile.cl/",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "https://logistica360chile.cl/",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFBEMm05OFpOQm9EOG5NUkNQZnZYNmcxSEVTWFhLUm84LVpKYUlCdjd3UkYwZVNaajhXZWplUkkzbV9uUm5UaVQ5WWVOYVNiN3ZoRDlHcTlmVDU2R0hCRXFucXBZOFlibVN3aGUzYldLLTRTTEo0eGp5aTU5SDAtODRSOFR2UWFyMWo5eElOVnVLTVFiRU1BTzZRQjZKQ2liT2Q2QWxPQUZjVGUwVGF4bXZmcC02TE5YZEs4X204bzd0OWJNVGRaZU1tY0dpTHpxcThWQi1ITGVENEU?oc=5",
-          "fecha": "Mon, 28 Sep 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-09-28T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 48
+      "id": 45
     },
     {
       "tipo_evento": "paro",
@@ -1026,7 +974,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-05T08:00:00+00:00",
       "score": 0.0693,
-      "id": 49
+      "id": 46
     },
     {
       "tipo_evento": "paro",
@@ -1045,7 +993,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-15T08:00:00+00:00",
       "score": 0.0693,
-      "id": 50
+      "id": 47
     },
     {
       "tipo_evento": "paro",
@@ -1066,7 +1014,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-12-07T08:00:00+00:00",
       "score": 0.0693,
-      "id": 51
+      "id": 48
     },
     {
       "tipo_evento": "paro",
@@ -1085,7 +1033,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-03T08:00:00+00:00",
       "score": 0.0693,
-      "id": 52
+      "id": 49
     },
     {
       "tipo_evento": "paro",
@@ -1104,26 +1052,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-19T07:00:00+00:00",
       "score": 0.0693,
-      "id": 53
-    },
-    {
-      "tipo_evento": "paro",
-      "ubicacion": "",
-      "severidad": 2,
-      "resumen": "Mario Strikers Charged recibe Port Nativo de PC con 4K, 240 FPS, K&M, Multijugador Local y más - PC Master Race Latinoamérica",
-      "actores": [],
-      "fuentes": [
-        {
-          "fuente": "PC Master Race Latinoamérica",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PcEJIZHZUUXU5Zm5WQldVQWw3aE54Q0w0WWowdGtHTUpES1p5ZWQ5Sm9sWHUyek16NU9aNFpOZ0FteWRWTEdTVHZRUEVzWkdwZEJ2b0ZZTXdydzJIYVpvbldoSWUtaUhJQllnMXBDSmgtRmhnelRjZ3hlNjJlQQ?oc=5",
-          "fecha": "Sun, 18 Oct 2026 07:00:00 GMT",
-          "origen": "google_news"
-        }
-      ],
-      "n_fuentes": 1,
-      "fecha_mas_reciente": "2026-10-18T07:00:00+00:00",
-      "score": 0.0693,
-      "id": 54
+      "id": 50
     },
     {
       "tipo_evento": "paro",
@@ -1142,7 +1071,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-30T07:00:00+00:00",
       "score": 0.0693,
-      "id": 55
+      "id": 51
     },
     {
       "tipo_evento": "paro",
@@ -1161,7 +1090,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 56
+      "id": 52
     },
     {
       "tipo_evento": "congestion",
@@ -1180,7 +1109,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-10-20T07:00:00+00:00",
       "score": 0.0693,
-      "id": 57
+      "id": 53
     },
     {
       "tipo_evento": "congestion",
@@ -1199,7 +1128,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-27T08:00:00+00:00",
       "score": 0.0693,
-      "id": 58
+      "id": 54
     },
     {
       "tipo_evento": "congestion",
@@ -1218,7 +1147,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-31T04:02:57+00:00",
       "score": 0.0693,
-      "id": 59
+      "id": 55
     },
     {
       "tipo_evento": "congestion",
@@ -1237,7 +1166,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-09-04T07:00:00+00:00",
       "score": 0.0693,
-      "id": 60
+      "id": 56
     },
     {
       "tipo_evento": "congestion",
@@ -1256,7 +1185,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-19T08:00:00+00:00",
       "score": 0.0693,
-      "id": 61
+      "id": 57
     },
     {
       "tipo_evento": "congestion",
@@ -1275,7 +1204,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-11-21T08:00:00+00:00",
       "score": 0.0693,
-      "id": 62
+      "id": 58
     },
     {
       "tipo_evento": "congestion",
@@ -1294,7 +1223,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-05T07:00:00+00:00",
       "score": 0.0693,
-      "id": 63
+      "id": 59
     },
     {
       "tipo_evento": "congestion",
@@ -1313,7 +1242,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-26T07:00:00+00:00",
       "score": 0.0693,
-      "id": 64
+      "id": 60
     },
     {
       "tipo_evento": "congestion",
@@ -1332,7 +1261,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-10T07:00:00+00:00",
       "score": 0.0693,
-      "id": 65
+      "id": 61
     },
     {
       "tipo_evento": "congestion",
@@ -1351,7 +1280,7 @@
       "n_fuentes": 1,
       "fecha_mas_reciente": "2026-08-27T07:00:00+00:00",
       "score": 0.0693,
-      "id": 66
+      "id": 62
     }
   ]
 }
